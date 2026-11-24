@@ -76,6 +76,12 @@ export const Header: React.FC = () => {
               )}
             </div>
 
+            <a
+              href="https://cyber.stigg.ca"
+              className="text-text-secondary hover:text-stigg-red transition-colors"
+            >
+              Cyber
+            </a>
             <Link
               to="/blog"
               className={`text-text-secondary hover:text-stigg-red transition-colors ${
@@ -145,6 +151,13 @@ export const Header: React.FC = () => {
                 </div>
               </div>
 
+              <a
+                href="https://cyber.stigg.ca"
+                className="text-text-secondary hover:text-stigg-red transition-colors"
+                onClick={() => setIsMenuOpen(false)}
+              >
+                Cyber
+              </a>
               <Link
                 to="/blog"
                 className="text-text-secondary hover:text-stigg-red transition-colors"
