@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { useParams, Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown, ChevronUp, CheckCircle, Phone, Mail } from 'lucide-react';
 import { SEOHead } from '../components/SEOHead';
@@ -10,6 +10,27 @@ export const ServiceDetail: React.FC = () => {
   const { serviceId } = useParams<{ serviceId: string }>();
   const [openFaq, setOpenFaq] = useState<number | null>(null);
   const [showAIAssistant, setShowAIAssistant] = useState(false);
+  const [clearOfHero, setClearOfHero] = useState(false);
+
+  useEffect(() => {
+    const update = () => {
+      const hero = document.querySelector('main section');
+      if (!hero) {
+        setClearOfHero(true);
+        return;
+      }
+      const rect = hero.getBoundingClientRect();
+      const buttonTop = window.innerHeight - 96;
+      setClearOfHero(!(rect.bottom > buttonTop && rect.top < window.innerHeight));
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    return () => {
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+    };
+  }, []);
 
   const services = {
     'security-guards': {
@@ -223,7 +244,7 @@ export const ServiceDetail: React.FC = () => {
           <p className="text-lg text-gray-600 mb-8">The service you're looking for doesn't exist.</p>
           <Link
             to="/services"
-            className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors"
           >
             Back to Services
           </Link>
@@ -241,15 +262,15 @@ export const ServiceDetail: React.FC = () => {
         canonicalUrl={`/services/${serviceId}`}
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
               <nav className="mb-6">
-                <Link to="/services" className="text-blue-200 hover:text-white">
+                <Link to="/services" className="text-white/80 hover:text-white">
                   Services
                 </Link>
-                <span className="mx-2 text-blue-200">›</span>
+                <span className="mx-2 text-white/80">›</span>
                 <span className="text-white">{service.title}</span>
               </nav>
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -322,7 +343,7 @@ export const ServiceDetail: React.FC = () => {
             {service.clientTypes.map((clientType, index) => (
               <div key={index} className="bg-white p-6 rounded-lg shadow-md">
                 <div className="flex items-center">
-                  <div className="bg-blue-100 text-blue-600 w-8 h-8 rounded-full flex items-center justify-center mr-3">
+                  <div className="bg-stigg-bg-subtle text-stigg-navy w-8 h-8 rounded-lg flex items-center justify-center mr-3">
                     <CheckCircle className="h-5 w-5" />
                   </div>
                   <span className="text-gray-700 font-medium">{clientType}</span>
@@ -390,7 +411,7 @@ export const ServiceDetail: React.FC = () => {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-stigg-red text-white">
+      <section className="py-24 lg:py-32 bg-stigg-navy text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl font-bold mb-4">Ready to Get Started?</h2>
@@ -451,15 +472,16 @@ export const ServiceDetail: React.FC = () => {
         />
       )}
 
-      {/* Floating AI Assistant Trigger */}
-      <div className="fixed bottom-20 right-4 z-40">
-        <button
-          onClick={() => setShowAIAssistant(true)}
-          className="bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition-colors"
-        >
-          <span className="text-sm font-semibold">Ask AI Expert</span>
-        </button>
-      </div>
+      {clearOfHero && !showAIAssistant && (
+        <div className="fixed bottom-20 right-4 z-40">
+          <button
+            onClick={() => setShowAIAssistant(true)}
+            className="bg-stigg-navy text-white px-4 py-3 rounded-lg hover:bg-stigg-ink transition-colors"
+          >
+            <span className="text-sm font-semibold">Ask AI Expert</span>
+          </button>
+        </div>
+      )}
     </div>
   );
 };

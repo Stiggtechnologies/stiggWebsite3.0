@@ -44,7 +44,7 @@ export const About: React.FC = () => {
         canonicalUrl="/about"
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -164,7 +164,7 @@ export const About: React.FC = () => {
       </section>
 
       {/* Mission Section */}
-      <section className="py-24 lg:py-32 bg-stigg-red text-white">
+      <section className="py-24 lg:py-32 bg-stigg-navy text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
             Our Mission

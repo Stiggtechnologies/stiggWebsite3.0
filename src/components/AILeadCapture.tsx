@@ -130,7 +130,7 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
         <div className="p-6">
           <div className="flex justify-between items-center mb-6">
             <div className="flex items-center">
-              <div className="bg-blue-100 text-blue-600 w-10 h-10 rounded-full flex items-center justify-center mr-3">
+              <div className="bg-stigg-bg-subtle text-stigg-navy w-10 h-10 rounded-full flex items-center justify-center mr-3">
                 <Brain className="h-5 w-5" />
               </div>
               <div>
@@ -147,17 +147,17 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
           </div>
 
           {/* AI Insights */}
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
+          <div className="bg-stigg-bg-subtle border border-black/10 rounded-lg p-4 mb-6">
             <div className="flex items-center mb-2">
-              <Target className="h-4 w-4 text-blue-600 mr-2" />
-              <span className="text-sm font-medium text-blue-900">AI Analysis</span>
+              <Target className="h-4 w-4 text-stigg-navy mr-2" />
+              <span className="text-sm font-medium text-stigg-navy">AI Analysis</span>
             </div>
-            <p className="text-sm text-blue-800 mb-2">
+            <p className="text-sm text-stigg-ink mb-2">
               Based on your browsing behavior, you're showing high interest in security solutions.
             </p>
             <div className="flex items-center">
-              <TrendingUp className="h-4 w-4 text-blue-600 mr-2" />
-              <span className="text-sm text-blue-800">Lead Score: {leadScore}/100</span>
+              <TrendingUp className="h-4 w-4 text-stigg-navy mr-2" />
+              <span className="text-sm text-stigg-ink">Lead Score: {leadScore}/100</span>
             </div>
           </div>
 
@@ -172,7 +172,7 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
                 required
                 value={formData.email}
                 onChange={(e) => setFormData(prev => ({ ...prev, email: e.target.value }))}
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stigg-red"
                 placeholder="your@email.com"
               />
             </div>
@@ -186,7 +186,7 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
                 id="company"
                 value={formData.company}
                 onChange={(e) => setFormData(prev => ({ ...prev, company: e.target.value }))}
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stigg-red"
                 placeholder="Your Company"
               />
             </div>
@@ -199,7 +199,7 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
                 id="role"
                 value={formData.role}
                 onChange={(e) => setFormData(prev => ({ ...prev, role: e.target.value }))}
-                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+                className="w-full px-3 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stigg-red"
               >
                 <option value="">Select your role</option>
                 <option value="owner">Business Owner</option>
@@ -221,7 +221,7 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
                       type="checkbox"
                       checked={formData.securityChallenges.includes(challenge.id)}
                       onChange={() => handleChallengeChange(challenge.id)}
-                      className="rounded border-gray-300 text-blue-600 focus:ring-blue-500"
+                      className="rounded border-gray-300 text-stigg-navy focus:ring-stigg-red"
                     />
                     <span className="ml-2 text-sm text-gray-700">{challenge.label}</span>
                   </label>
@@ -241,7 +241,7 @@ export const AILeadCapture: React.FC<AILeadCaptureProps> = ({
 
             <button
               type="submit"
-              className="w-full bg-blue-600 text-white py-3 px-4 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+              className="w-full bg-stigg-red text-white py-3 px-4 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors"
             >
               Get My Personalized Security Assessment
             </button>

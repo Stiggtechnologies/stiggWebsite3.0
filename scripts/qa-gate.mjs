@@ -1,5 +1,5 @@
 import { chromium } from 'playwright';
-import { readdir, readFile, stat } from 'node:fs/promises';
+import { access, readdir, readFile, stat } from 'node:fs/promises';
 import path from 'node:path';
 
 const root = process.cwd();
@@ -93,6 +93,64 @@ function scanText(file, text) {
   }
 }
 
+const adminPages = new Set([
+  'AdvancedAnalytics.tsx',
+  'Analytics.tsx',
+  'AutomationDashboard.tsx',
+  'BlogAdmin.tsx',
+  'BlogEditor.tsx',
+  'NewsletterManager.tsx',
+  'OperationsDashboard.tsx',
+]);
+
+async function resolveImport(fromFile, spec) {
+  const base = path.resolve(path.dirname(fromFile), spec);
+  const candidates = [base, `${base}.tsx`, `${base}.ts`, `${base}.jsx`, `${base}.js`, path.join(base, 'index.tsx'), path.join(base, 'index.ts')];
+  for (const candidate of candidates) {
+    try {
+      await access(candidate);
+      return candidate;
+    } catch {
+      // try the next extension
+    }
+  }
+  return null;
+}
+
+async function scanPublicColourClasses() {
+  const pageDir = path.join(root, 'src', 'pages');
+  const pages = (await readdir(pageDir)).filter((name) => name.endsWith('.tsx') && !adminPages.has(name));
+  const queue = pages.map((name) => path.join(pageDir, name));
+  queue.push(
+    path.join(root, 'src', 'components', 'Header.tsx'),
+    path.join(root, 'src', 'components', 'Footer.tsx'),
+    path.join(root, 'src', 'components', 'ChatbotWidget.tsx'),
+    path.join(root, 'src', 'components', 'AILeadCapture.tsx'),
+  );
+  const seen = new Set();
+  const classRe = /\b[\w:-]*(?:blue|indigo)-\d{2,3}\b/g;
+  while (queue.length) {
+    const file = queue.shift();
+    if (!file || seen.has(file)) continue;
+    seen.add(file);
+    let text = '';
+    try {
+      text = await readFile(file, 'utf8');
+    } catch {
+      continue;
+    }
+    const matches = [...new Set(text.match(classRe) || [])];
+    const rel = path.relative(root, file);
+    for (const match of matches) fail('colour', `${rel} uses off-brand class ${match}`);
+    const importRe = /from\s+['"](\.[^'"]+)['"]/g;
+    let found;
+    while ((found = importRe.exec(text))) {
+      const resolved = await resolveImport(file, found[1]);
+      if (resolved && resolved.startsWith(path.join(root, 'src')) && !adminPages.has(path.basename(resolved))) queue.push(resolved);
+    }
+  }
+}
+
 async function scanFiles() {
   const files = [
     ...(await walk(path.join(root, 'src'))),
@@ -161,6 +219,83 @@ async function checkPreview(base) {
           }
         }
 
+        await page.waitForTimeout(1500);
+        const visual = await page.evaluate(() => {
+          const parse = (value) => {
+            const match = value.match(/rgba?\(([^)]+)\)/);
+            if (!match) return null;
+            const parts = match[1].split(',').map((part) => parseFloat(part.trim()));
+            return { r: parts[0], g: parts[1], b: parts[2], a: parts.length > 3 ? parts[3] : 1 };
+          };
+          const composite = (fg, bg) => ({
+            r: fg.r * fg.a + bg.r * (1 - fg.a),
+            g: fg.g * fg.a + bg.g * (1 - fg.a),
+            b: fg.b * fg.a + bg.b * (1 - fg.a),
+            a: 1,
+          });
+          const channel = (value) => {
+            const c = value / 255;
+            return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;
+          };
+          const luminance = (color) => 0.2126 * channel(color.r) + 0.7152 * channel(color.g) + 0.0722 * channel(color.b);
+          const ratio = (a, b) => {
+            const l1 = luminance(a);
+            const l2 = luminance(b);
+            const lighter = Math.max(l1, l2);
+            const darker = Math.min(l1, l2);
+            return (lighter + 0.05) / (darker + 0.05);
+          };
+          const painted = (el) => {
+            let bg = { r: 255, g: 255, b: 255, a: 1 };
+            const chain = [];
+            let node = el;
+            while (node) {
+              chain.push(node);
+              node = node.parentElement;
+            }
+            for (let i = chain.length - 1; i >= 0; i -= 1) {
+              const color = parse(getComputedStyle(chain[i]).backgroundColor);
+              if (color && color.a > 0) bg = composite(color, bg);
+            }
+            let fg = parse(getComputedStyle(el).color) || { r: 0, g: 0, b: 0, a: 1 };
+            if (fg.a < 1) fg = composite(fg, bg);
+            return { fg, bg };
+          };
+          const hero = document.querySelector('main section');
+          const contrast = [];
+          if (hero) {
+            for (const el of hero.querySelectorAll('h1, h2, p')) {
+              const text = (el.innerText || '').trim();
+              if (!text) continue;
+              const colors = painted(el);
+              const score = ratio(colors.fg, colors.bg);
+              if (score < 4.5) {
+                contrast.push(`${el.tagName} "${text.slice(0, 80)}" contrast ${score.toFixed(2)}:1`);
+              }
+            }
+          }
+          const faded = [];
+          const limit = window.innerHeight * 2;
+          for (const el of document.querySelectorAll('body *')) {
+            const rect = el.getBoundingClientRect();
+            const top = rect.top + window.scrollY;
+            if (rect.width < 1 || rect.height < 1 || top > limit || rect.bottom < 0) continue;
+            let opacity = 1;
+            let node = el;
+            while (node) {
+              opacity *= parseFloat(getComputedStyle(node).opacity || '1');
+              node = node.parentElement;
+            }
+            if (opacity < 0.5) {
+              const label = (el.innerText || el.getAttribute('aria-label') || el.tagName).trim().slice(0, 60);
+              faded.push(`${el.tagName} "${label}" opacity ${opacity.toFixed(2)}`);
+            }
+          }
+          return { contrast, faded: faded.slice(0, 12) };
+        });
+        for (const item of visual.contrast) fail('contrast', `${href} at ${width}px ${item}`);
+        for (const item of visual.faded) fail('opacity', `${href} at ${width}px ${item}`);
+
         if (width !== 1280) continue;
 
         const found = await page.evaluate(() => {
@@ -208,6 +343,7 @@ async function checkPreview(base) {
 const preview = process.argv[2] || process.env.QA_BASE_URL;
 
 await scanFiles();
+await scanPublicColourClasses();
 if (!preview) {
   fail('preview', 'Pass the preview URL: npm run qa:gate -- http://127.0.0.1:4173');
 } else {

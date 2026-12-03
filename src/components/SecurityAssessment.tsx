@@ -491,7 +491,7 @@ export const SecurityAssessment: React.FC = () => {
             </div>
 
             {/* Cost Estimate */}
-            <div className="bg-blue-50 border border-blue-200 rounded-lg p-6">
+            <div className="bg-stigg-bg-subtle border border-black/10 rounded-lg p-6">
               <h4 className="text-xl font-semibold text-gray-900 mb-2">Estimated Investment</h4>
               <p className="text-2xl font-bold text-stigg-red mb-2">{result.estimatedCost}</p>
               <p className="text-gray-600 text-sm">

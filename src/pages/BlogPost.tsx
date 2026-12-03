@@ -109,10 +109,10 @@ export const BlogPost: React.FC = () => {
       <BlogEngagement post={post} onEngagement={handleEngagement} />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="mb-6">
-            <Link to="/blog" className="text-blue-200 hover:text-white inline-flex items-center">
+            <Link to="/blog" className="text-white/80 hover:text-white inline-flex items-center">
               <ArrowLeft className="mr-2 h-4 w-4" />
               Back to Blog
             </Link>
@@ -122,7 +122,7 @@ export const BlogPost: React.FC = () => {
             <span className="bg-white bg-opacity-20 text-white px-3 py-1 rounded-full text-sm font-medium mr-3">
               {post.category}
             </span>
-            <span className="text-blue-200 text-sm">
+            <span className="text-white/80 text-sm">
               {post.readTime} minute read
             </span>
           </div>
@@ -176,7 +176,7 @@ export const BlogPost: React.FC = () => {
                 {post.tags.map((tag, index) => (
                   <span
                     key={index}
-                    className="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium hover:bg-blue-100 transition-colors"
+                    className="bg-stigg-bg-subtle text-stigg-navy px-3 py-1 rounded-lg text-sm font-medium hover:bg-stigg-navy hover:text-white transition-colors"
                   >
                     {tag}
                   </span>

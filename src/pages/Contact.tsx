@@ -79,7 +79,7 @@ export const Contact: React.FC = () => {
         canonicalUrl="/contact"
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
@@ -265,7 +265,7 @@ export const Contact: React.FC = () => {
             <div className="space-y-8">
               {/* Map Placeholder */}
               <div className="bg-gray-200 rounded-lg overflow-hidden">
-                <div className="h-64 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                <div className="h-64 bg-stigg-bg-subtle flex items-center justify-center">
                   <div className="text-center">
                     <MapPin className="h-12 w-12 text-stigg-red mx-auto mb-4" />
                     <h3 className="text-lg font-semibold text-gray-700 mb-2">Service Areas</h3>

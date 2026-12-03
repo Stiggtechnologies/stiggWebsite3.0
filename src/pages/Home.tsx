@@ -5,7 +5,6 @@ import { SEOHead } from '../components/SEOHead';
 import { ClientLogos } from '../components/ClientLogos';
 import { CertificationBadges } from '../components/CertificationBadges';
 import { ServiceHighlights } from '../components/ServiceHighlights';
-import { assets } from '../data/assets';
 import { getFeaturedPosts } from '../data/blogPosts';
 import { SecurityAssessment } from '../components/SecurityAssessment';
 
@@ -55,21 +54,15 @@ export const Home: React.FC = () => {
         schema="LocalBusiness"
       />
       {/* Hero Section */}
-      <section className="relative bg-stigg-navy text-white overflow-hidden">
-        <img
-          src={assets.hero.main}
-          alt=""
-          className="absolute inset-0 h-full w-full object-cover"
-        />
-        <div className="absolute inset-0 bg-stigg-navy/80"></div>
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
+      <section className="bg-stigg-navy text-white">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24 lg:py-32">
           <div className="max-w-3xl">
-            <p className="eyebrow text-white/70 mb-4">Stigg Security</p>
+            <p className="eyebrow text-white/80 mb-4">Stigg Security</p>
             <h1 className="text-3xl md:text-4xl font-medium text-white mb-6">
               Security across Alberta
             </h1>
-            <p className="text-lg text-white/80 mb-8 max-w-2xl">
-              Stigg Security protects your people, property, and high-value assets with professional security guards, AI-enabled surveillance, and secure transportation of high-value goods across Alberta and Western Canada.
+            <p className="text-lg text-white/80 mb-8">
+              Professional guards, surveillance, and secure transport for Alberta and Western Canada.
             </p>
             <div className="flex flex-col sm:flex-row sm:items-center gap-6">
               <Link to="/quote" className="btn">

@@ -1,6 +1,5 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { 
-  MessageCircle, 
   X, 
   Send, 
   Bot, 
@@ -49,6 +48,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
   const [userId] = useState(() => Math.random().toString(36).substr(2, 9));
   const [showLeadCapture, setShowLeadCapture] = useState(false);
   const [leadData, setLeadData] = useState({ email: '', phone: '', company: '' });
+  const [clearOfHero, setClearOfHero] = useState(false);
   
   const messagesEndRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
@@ -57,6 +57,27 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
   useEffect(() => {
     messagesEndRef.current?.scrollIntoView({ behavior: 'smooth' });
   }, [messages]);
+
+  useEffect(() => {
+    const update = () => {
+      const hero = document.querySelector('main section');
+      if (!hero) {
+        setClearOfHero(true);
+        return;
+      }
+      const rect = hero.getBoundingClientRect();
+      const buttonTop = window.innerHeight - 72;
+      const overlaps = rect.bottom > buttonTop && rect.top < window.innerHeight;
+      setClearOfHero(!overlaps);
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    return () => {
+      window.removeEventListener('scroll', update);
+      window.removeEventListener('resize', update);
+    };
+  }, []);
 
   // Focus input when chat opens
   useEffect(() => {
@@ -245,16 +266,15 @@ What security concerns can I help you address today?`;
   };
 
   if (!isOpen) {
+    if (!clearOfHero) return null;
     return (
-      <div className="fixed bottom-4 right-4 z-50">
+      <div className="fixed bottom-4 right-4 z-40">
         <button
           onClick={() => setIsOpen(true)}
-          className="bg-stigg-red text-white p-4 rounded-full shadow-lg hover:bg-stigg-red-hover transition-colors group"
+          className="bg-stigg-navy text-white p-3 rounded-lg border border-white/20 hover:bg-stigg-ink transition-colors"
+          aria-label="Open chat"
         >
-          <MessageCircle className="h-6 w-6" />
-          <div className="absolute -top-2 -left-2 bg-blue-500 text-white text-xs rounded-full w-6 h-6 flex items-center justify-center animate-pulse">
-            <Bot className="h-3 w-3" />
-          </div>
+          <Bot className="h-5 w-5" />
         </button>
       </div>
     );
@@ -330,7 +350,7 @@ What security concerns can I help you address today?`;
                     <button
                       key={index}
                       onClick={() => handleSuggestionClick(suggestion)}
-                      className="text-xs bg-blue-50 text-blue-700 px-3 py-1 rounded-full hover:bg-blue-100 transition-colors"
+                      className="text-xs bg-stigg-bg-subtle text-stigg-navy px-3 py-1 rounded-lg hover:bg-stigg-navy hover:text-white transition-colors"
                     >
                       {suggestion}
                     </button>

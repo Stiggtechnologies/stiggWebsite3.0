@@ -7,25 +7,25 @@ export const CertificationBadges: React.FC = () => {
       icon: Shield,
       title: 'Alberta Licensed',
       description: 'Fully licensed security services provider',
-      color: 'bg-blue-100 text-blue-600'
+      color: 'bg-stigg-bg-subtle text-stigg-navy'
     },
     {
       icon: Award,
       title: 'Insured & Bonded',
       description: 'Comprehensive liability coverage',
-      color: 'bg-green-100 text-green-600'
+      color: 'bg-stigg-bg-subtle text-stigg-navy'
     },
     {
       icon: CheckCircle,
       title: 'BBB Accredited',
       description: 'Better Business Bureau member',
-      color: 'bg-purple-100 text-purple-600'
+      color: 'bg-stigg-bg-subtle text-stigg-navy'
     },
     {
       icon: Star,
       title: 'Quality management standards',
       description: 'Our ISO credential covers quality management. It is not an information-security certification.',
-      color: 'bg-yellow-100 text-yellow-600'
+      color: 'bg-stigg-bg-subtle text-stigg-red'
     }
   ];
 
