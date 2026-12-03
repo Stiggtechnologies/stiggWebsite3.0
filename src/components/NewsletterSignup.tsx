@@ -173,7 +173,7 @@ export const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
         <button
           type="submit"
           disabled={isSubmitting || !email}
-          className={`w-full ${variant === 'inline' ? 'bg-stigg-red text-white hover:bg-stigg-red-dark' : 'bg-white text-gray-900 hover:bg-gray-100'} py-3 px-6 rounded-lg font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center shadow-sm`}
+          className={`w-full ${variant === 'inline' ? 'bg-stigg-red text-white hover:bg-stigg-red-hover' : 'bg-white text-gray-900 hover:bg-gray-100'} py-3 px-6 rounded-lg font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center shadow-sm`}
         >
           {isSubmitting ? (
             <>

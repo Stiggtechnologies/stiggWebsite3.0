@@ -50,7 +50,7 @@ export const About: React.FC = () => {
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               About Stigg Security Inc.
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto">
               Alberta's trusted security partner, dedicated to protecting what matters most to you.
             </p>
           </div>
@@ -58,7 +58,7 @@ export const About: React.FC = () => {
       </section>
 
       {/* Company Story */}
-      <section className="py-16">
+      <section className="py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
@@ -78,7 +78,7 @@ export const About: React.FC = () => {
               </p>
               <p className="text-lg text-gray-600 mb-6">
                 Stigg now offers cybersecurity through{' '}
-                <a href="https://cyber.stigg.ca" className="text-stigg-red font-semibold hover:text-stigg-red-dark">
+                <a href="https://cyber.stigg.ca" className="text-stigg-red font-semibold hover:text-stigg-red-hover">
                   Stigg Cyber
                 </a>
                 , serving clients across Canada.
@@ -102,20 +102,18 @@ export const About: React.FC = () => {
                 </div>
               </div>
             </div>
-            <div className="relative">
+            <div className="media-grade h-[300px] md:h-[400px]">
               <img
-                src="/about.jpg"
-                alt="Stigg Security Team"
-                className="rounded-lg shadow-xl w-full h-[300px] md:h-[400px] object-cover object-center"
+                src="/guards/guard standing.webp"
+                alt="Stigg security officer on site"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-lg"></div>
             </div>
           </div>
         </div>
       </section>
 
       {/* Stats Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-24 lg:py-32 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -141,7 +139,7 @@ export const About: React.FC = () => {
       </section>
 
       {/* Values Section */}
-      <section className="py-16">
+      <section className="py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
@@ -166,12 +164,12 @@ export const About: React.FC = () => {
       </section>
 
       {/* Mission Section */}
-      <section className="py-16 bg-stigg-red text-white">
+      <section className="py-24 lg:py-32 bg-stigg-red text-white">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold mb-6">
             Our Mission
           </h2>
-          <p className="text-xl md:text-2xl text-blue-100 max-w-4xl mx-auto leading-relaxed">
+          <p className="text-xl md:text-2xl text-white/80 max-w-4xl mx-auto leading-relaxed">
             To provide comprehensive, reliable security solutions that protect our clients' assets, 
             employees, and peace of mind through professional service, advanced technology, and 
             unwavering commitment to excellence.
@@ -186,7 +184,7 @@ export const About: React.FC = () => {
       <OperationsShowcase />
 
       {/* Additional Team Section */}
-      <section className="py-16 bg-gray-50">
+      <section className="py-24 lg:py-32 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">

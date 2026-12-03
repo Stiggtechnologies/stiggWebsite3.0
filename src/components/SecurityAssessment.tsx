@@ -84,11 +84,11 @@ export const SecurityAssessment: React.FC = () => {
       id: 'budget',
       title: 'What\'s your approximate monthly budget?',
       options: [
-        { value: 'under-1k', label: 'Under $1,000', icon: '💰' },
-        { value: '1k-3k', label: '$1,000 - $3,000', icon: '💰' },
-        { value: '3k-5k', label: '$3,000 - $5,000', icon: '💰' },
-        { value: '5k-10k', label: '$5,000 - $10,000', icon: '💰' },
-        { value: 'over-10k', label: 'Over $10,000', icon: '💰' },
+        { value: 'under-1k', label: 'Smaller scope', icon: '💰' },
+        { value: '1k-3k', label: 'Modest scope', icon: '💰' },
+        { value: '3k-5k', label: 'Mid-size scope', icon: '💰' },
+        { value: '5k-10k', label: 'Larger scope', icon: '💰' },
+        { value: 'over-10k', label: 'Extensive scope', icon: '💰' },
         { value: 'flexible', label: 'Flexible - Show Me Options', icon: '🤝' }
       ]
     },
@@ -231,27 +231,7 @@ export const SecurityAssessment: React.FC = () => {
         break;
     }
 
-    // Cost estimation
-    switch (data.budget) {
-      case 'under-1k':
-        estimatedCost = '$800 - $1,200/month';
-        break;
-      case '1k-3k':
-        estimatedCost = '$1,500 - $3,500/month';
-        break;
-      case '3k-5k':
-        estimatedCost = '$3,000 - $6,000/month';
-        break;
-      case '5k-10k':
-        estimatedCost = '$5,000 - $12,000/month';
-        break;
-      case 'over-10k':
-        estimatedCost = '$10,000+/month - Enterprise Solution';
-        break;
-      default:
-        estimatedCost = 'Custom Quote Based on Needs';
-        break;
-    }
+    estimatedCost = 'Quoted after a conversation about your site';
 
     // Add property-specific recommendations
     if (data.propertyType === 'construction') {
@@ -277,7 +257,7 @@ export const SecurityAssessment: React.FC = () => {
 
   const getRiskColor = (level: string) => {
     switch (level) {
-      case 'critical': return 'text-red-600 bg-red-100';
+      case 'critical': return 'text-stigg-red bg-red-100';
       case 'high': return 'text-orange-600 bg-orange-100';
       case 'medium': return 'text-yellow-600 bg-yellow-100';
       case 'low': return 'text-green-600 bg-green-100';
@@ -312,11 +292,11 @@ export const SecurityAssessment: React.FC = () => {
             <Shield className="h-8 w-8 mr-3" />
             <div>
               <h2 className="text-2xl font-bold">Free Security Assessment</h2>
-              <p className="text-blue-100">Get personalized recommendations in 2 minutes</p>
+              <p className="text-white/80">Get personalized recommendations in 2 minutes</p>
             </div>
           </div>
           <div className="text-right">
-            <div className="text-sm text-blue-100">Step {Math.min(currentStep + 1, questions.length + 1)} of {questions.length + 1}</div>
+            <div className="text-sm text-white/80">Step {Math.min(currentStep + 1, questions.length + 1)} of {questions.length + 1}</div>
             <div className="w-32 bg-white bg-opacity-20 rounded-full h-2 mt-1">
               <div 
                 className="bg-white h-2 rounded-full transition-all duration-300"
@@ -439,7 +419,7 @@ export const SecurityAssessment: React.FC = () => {
               <button
                 type="submit"
                 disabled={isSubmitting}
-                className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors disabled:opacity-50 flex items-center justify-center"
+                className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors disabled:opacity-50 flex items-center justify-center"
               >
                 {isSubmitting ? (
                   <>
@@ -520,12 +500,12 @@ export const SecurityAssessment: React.FC = () => {
             </div>
 
             {/* Next Steps */}
-            <div className="bg-gradient-to-r from-stigg-red to-stigg-red-dark text-white rounded-lg p-6">
+            <div className="bg-gradient-to-r from-stigg-red to-stigg-red-hover text-white rounded-lg p-6">
               <h4 className="text-xl font-semibold mb-4">Next Steps</h4>
               <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                 <div>
                   <h5 className="font-semibold mb-2 text-white">Immediate Action Required:</h5>
-                  <ul className="space-y-1 text-sm text-blue-100">
+                  <ul className="space-y-1 text-sm text-white/80">
                     <li>• Free on-site security assessment</li>
                     <li>• Custom security plan development</li>
                     <li>• Implementation timeline discussion</li>
@@ -554,7 +534,7 @@ export const SecurityAssessment: React.FC = () => {
             <div className="text-center">
               <button
                 onClick={resetAssessment}
-                className="text-stigg-red hover:text-stigg-red-dark font-semibold"
+                className="text-stigg-red hover:text-stigg-red-hover font-semibold"
               >
                 Take Assessment Again
               </button>

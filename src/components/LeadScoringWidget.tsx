@@ -169,7 +169,7 @@ export const LeadScoringWidget: React.FC<LeadScoringWidgetProps> = ({ lead, onSc
   };
 
   const getScoreColor = (score: number) => {
-    if (score >= 80) return 'text-red-600';
+    if (score >= 80) return 'text-stigg-red';
     if (score >= 60) return 'text-orange-600';
     if (score >= 40) return 'text-yellow-600';
     return 'text-blue-600';
@@ -278,7 +278,7 @@ export const LeadScoringWidget: React.FC<LeadScoringWidgetProps> = ({ lead, onSc
         <div className="border-t border-gray-200 pt-6 mt-6">
           <div className="bg-red-50 border border-red-200 rounded-lg p-4">
             <div className="flex items-center">
-              <AlertTriangle className="h-5 w-5 text-red-600 mr-2" />
+              <AlertTriangle className="h-5 w-5 text-stigg-red mr-2" />
               <span className="text-sm font-medium text-red-800">
                 High-Priority Lead: Immediate Action Required
               </span>

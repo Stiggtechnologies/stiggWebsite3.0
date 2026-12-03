@@ -73,7 +73,7 @@ export const BlogPost: React.FC = () => {
           <p className="text-lg text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
           <Link
             to="/blog"
-            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center"
+            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors inline-flex items-center"
           >
             <ArrowLeft className="mr-2 h-5 w-5" />
             Back to Blog
@@ -131,7 +131,7 @@ export const BlogPost: React.FC = () => {
             {post.title}
           </h1>
           
-          <div className="flex items-center text-blue-100 space-x-6">
+          <div className="flex items-center text-white/80 space-x-6">
             <div className="flex items-center">
               <User className="h-5 w-5 mr-2" />
               <span>{post.author}</span>
@@ -258,7 +258,7 @@ export const BlogPost: React.FC = () => {
                     </p>
                     <Link
                       to={`/blog/${relatedPost.slug}`}
-                      className="text-stigg-red hover:text-stigg-red-dark font-semibold text-sm inline-flex items-center"
+                      className="text-stigg-red hover:text-stigg-red-hover font-semibold text-sm inline-flex items-center"
                     >
                       Read More
                       <ArrowLeft className="ml-1 h-4 w-4 rotate-180" />
@@ -284,7 +284,7 @@ function formatBlogContent(content: string): string {
     .replace(/^#### (.*$)/gm, '<h4 class="text-lg font-semibold text-gray-900 mb-2 mt-4 scroll-mt-20">$1</h4>')
     
     // Convert markdown links to HTML
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-stigg-red hover:text-stigg-red-dark underline font-medium">$1</a>')
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-stigg-red hover:text-stigg-red-hover underline font-medium">$1</a>')
     
     // Convert markdown bold to HTML
     .replace(/\*\*(.*?)\*\*/g, '<strong class="font-bold text-gray-900">$1</strong>')

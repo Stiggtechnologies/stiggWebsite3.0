@@ -4,16 +4,16 @@ import { Phone, Mail, MapPin, Clock } from 'lucide-react';
 
 export const Footer: React.FC = () => {
   return (
-    <footer className="bg-gray-900 text-white">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+    <footer className="bg-stigg-navy text-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-24">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
           {/* Company Info */}
           <div className="space-y-4">
             <div className="flex items-center space-x-3">
               <img
-                src="/download Stigg.jpeg"
-                alt="Stigg Security Inc."
-                className="h-20 w-auto"
+                src="/stigg-wordmark-white.png"
+                alt="Stigg"
+                className="h-9 w-auto"
               />
             </div>
             <p className="text-gray-200 text-sm">
@@ -112,7 +112,7 @@ export const Footer: React.FC = () => {
 
         <div className="border-t border-gray-800 mt-8 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-300 text-sm">
-            © 2025 Stigg Security Inc. All rights reserved.
+            © 2026 Stigg Security Inc. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <Link to="/privacy" className="text-gray-300 hover:text-white transition-colors text-sm">

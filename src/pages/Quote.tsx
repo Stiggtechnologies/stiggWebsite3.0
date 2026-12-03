@@ -122,7 +122,7 @@ export const Quote: React.FC = () => {
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Get Your Free Security Quote Today
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto">
               Tell us about your security needs and we'll respond within 2 hours with a customized solution. 100% Satisfaction Guaranteed.
             </p>
           </div>
@@ -291,11 +291,11 @@ export const Quote: React.FC = () => {
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stigg-red"
                       >
                         <option value="">Select budget range</option>
-                        <option value="under-5k">Under $5,000</option>
-                        <option value="5k-15k">$5,000 - $15,000</option>
-                        <option value="15k-30k">$15,000 - $30,000</option>
-                        <option value="30k-50k">$30,000 - $50,000</option>
-                        <option value="over-50k">Over $50,000</option>
+                        <option value="under-5k">Smaller scope</option>
+                        <option value="5k-15k">Modest scope</option>
+                        <option value="15k-30k">Mid-size scope</option>
+                        <option value="30k-50k">Larger scope</option>
+                        <option value="over-50k">Extensive scope</option>
                       </select>
                     </div>
                     <div>
@@ -336,7 +336,7 @@ export const Quote: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isAutomating}
-                    className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center"
+                    className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center"
                   >
                     {isAutomating ? (
                       <>

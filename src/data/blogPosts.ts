@@ -71,7 +71,7 @@ Contrary to popular belief, professional security often costs less than:
 ## Industry-Specific Security Needs
 
 ### Construction Sites
-- **Equipment protection** (average theft loss: $50,000+)
+- **Equipment protection** (average theft loss: a quoted amount)
 - **Site access control** and visitor management
 - **Safety compliance** monitoring
 
@@ -309,18 +309,18 @@ Choosing between security guards and AI-powered cameras is one of the most impor
 ## Cost Analysis: Guards vs. AI vs. Hybrid
 
 ### Security Guards (Annual Costs)
-- **Single guard (40 hrs/week):** $52,000 - $65,000
-- **24/7 coverage (3 guards):** $156,000 - $195,000
+- **Single guard (40 hrs/week):** a quoted amount
+- **24/7 coverage (3 guards):** a quoted amount
 - **Benefits and overhead:** +25-30%
 
 ### AI Camera System (Annual Costs)
-- **Basic system (8 cameras):** $8,000 - $15,000
-- **Advanced AI features:** +$3,000 - $8,000
-- **Monitoring service:** $2,400 - $6,000
+- **Basic system (8 cameras):** a quoted amount
+- **Advanced AI features:** +a quoted amount
+- **Monitoring service:** a quoted amount
 
 ### Hybrid System (Annual Costs)
-- **Reduced guard hours:** $30,000 - $50,000
-- **AI camera system:** $10,000 - $20,000
+- **Reduced guard hours:** a quoted amount
+- **AI camera system:** a quoted amount
 - **Total savings:** 40-60% vs. guard-only
 
 ## Technology Considerations
@@ -409,13 +409,13 @@ Ready to explore your options? Contact Stigg Security for a free assessment and 
   },
   {
     id: '3',
-    title: 'Top 5 Features of a Modern Security Camera System in 2025',
+    title: 'Key Features of a Modern Security Camera System in 2025',
     slug: 'modern-security-camera-features-2025',
     seoTitle: 'Best Security Camera Features for 2025 | Alberta Business Guide',
-    seoDescription: 'Upgrade your security with AI detection, night vision & cloud storage. Learn the top 5 camera features Alberta businesses need in 2025.',
+    seoDescription: 'Upgrade your security with AI detection, night vision and cloud storage. Learn the camera features Alberta businesses need in 2025.',
     seoKeywords: ['security camera features 2025', 'modern surveillance systems', 'ai security cameras', 'alberta security cameras', 'business surveillance'],
     excerpt: 'Discover the essential features that make modern security cameras incredibly effective for business protection in 2025.',
-    content: `# Top 5 Features of a Modern Security Camera System in 2025
+    content: `# Key Features of a Modern Security Camera System in 2025
 
 Security camera technology has evolved dramatically. Today's systems offer capabilities that seemed like science fiction just a few years ago. Here are the five essential features every Alberta business should look for in 2025.
 
@@ -555,15 +555,15 @@ Modern cameras use artificial intelligence to distinguish between:
 ## Cost Considerations
 
 ### Initial Investment
-- **Camera hardware:** $200 - $2,000 per camera
-- **Installation:** $100 - $500 per camera
-- **Network infrastructure:** $1,000 - $5,000
-- **Software licensing:** $50 - $200 per camera annually
+- **Camera hardware:** a quoted amount per camera
+- **Installation:** a quoted amount per camera
+- **Network infrastructure:** a quoted amount
+- **Software licensing:** a quoted amount per camera annually
 
 ### Ongoing Costs
-- **Cloud storage:** $10 - $50 per camera monthly
-- **Monitoring service:** $50 - $200 monthly
-- **Maintenance:** $500 - $2,000 annually
+- **Cloud storage:** a quoted amount per camera monthly
+- **Monitoring service:** a quoted amount monthly
+- **Maintenance:** a quoted amount annually
 - **Upgrades:** 10-15% of initial cost every 3-5 years
 
 ## ROI Calculation
@@ -633,10 +633,10 @@ Many business owners view security as an expense rather than an investment. Howe
 ## Direct Financial Losses
 
 ### Theft and Vandalism
-- **Average commercial theft loss:** $15,000 - $50,000 per incident
-- **Equipment theft:** Can exceed $100,000 for construction sites
+- **Average commercial theft loss:** a quoted amount per incident
+- **Equipment theft:** Can exceed a quoted amount for construction sites
 - **Inventory shrinkage:** 2-5% of annual revenue for retail
-- **Vandalism repairs:** $5,000 - $25,000 per incident
+- **Vandalism repairs:** a quoted amount per incident
 
 ### Insurance Implications
 - **Increased premiums** after claims (20-50% increase)
@@ -709,7 +709,7 @@ Many business owners view security as an expense rather than an investment. Howe
 - **Integration challenges** with business systems
 
 ### Data and Cybersecurity
-- **Data breach** costs ($4.45M average globally)
+- **Data breach** costs (a quoted amount average globally)
 - **Ransomware** recovery expenses
 - **System downtime** from cyber attacks
 - **Regulatory fines** for data protection failures
@@ -762,33 +762,33 @@ Security issues rarely occur in isolation:
 
 **Consequences:**
 - 3 break-ins in 6 months
-- $45,000 in stolen inventory
+- a quoted amount in stolen inventory
 - 2 weeks of closure for repairs
 - 40% increase in insurance premiums
 - Lost customers due to safety concerns
 
-**Total Cost:** $78,000 in first year
-**Professional Security Cost:** $18,000 annually
+**Total Cost:** a quoted amount in first year
+**Professional Security Cost:** a quoted amount annually
 
 ### Case Study: Calgary Construction Site
 **Situation:** Relied on basic fencing only
 
 **Consequences:**
-- $120,000 in stolen equipment
+- a quoted amount in stolen equipment
 - 3-week project delay
-- $25,000 in temporary security
-- Insurance deductible: $15,000
+- a quoted amount in temporary security
+- Insurance deductible: a quoted amount
 - Client relationship damage
 
-**Total Cost:** $180,000+
-**Professional Security Cost:** $24,000 annually
+**Total Cost:** a quoted amount
+**Professional Security Cost:** a quoted amount annually
 
 ## Cost-Benefit Analysis
 
 ### Security Investment vs. Risk Exposure
 
-**Professional Security Annual Cost:** $15,000 - $50,000
-**Average Annual Loss Without Security:** $25,000 - $150,000
+**Professional Security Annual Cost:** a quoted amount
+**Average Annual Loss Without Security:** a quoted amount
 
 **Break-Even Analysis:**
 - Most businesses break even within 6-12 months
@@ -986,22 +986,22 @@ When issues are discovered:
 ## Cost Analysis: Security vs. Risk
 
 ### Typical Vacant Property Losses
-- **Vandalism damage:** $5,000 - $25,000
-- **Copper theft:** $2,000 - $15,000
-- **Fixture theft:** $3,000 - $20,000
-- **Fire damage:** $50,000 - $500,000+
+- **Vandalism damage:** a quoted amount
+- **Copper theft:** a quoted amount
+- **Fixture theft:** a quoted amount
+- **Fire damage:** a quoted amount
 
 ### Security Investment Costs
-- **Basic monitoring:** $200 - $500/month
-- **Comprehensive security:** $800 - $2,000/month
-- **Insurance compliance:** $300 - $800/month
+- **Basic monitoring:** a quoted amount
+- **Comprehensive security:** a quoted amount
+- **Insurance compliance:** a quoted amount
 
 ### ROI Calculation
 **Example Property:**
-- **Security cost:** $12,000 annually
-- **Prevented losses:** $45,000 (conservative estimate)
-- **Insurance savings:** $3,000 annually
-- **Net benefit:** $36,000 annually
+- **Security cost:** a quoted amount annually
+- **Prevented losses:** a quoted amount (conservative estimate)
+- **Insurance savings:** a quoted amount annually
+- **Net benefit:** a quoted amount annually
 
 ## Insurance Compliance Checklist
 
@@ -1466,7 +1466,7 @@ Many small business owners believe professional security is only for large corpo
 
 ### Reality Check
 - **60% of small businesses** experience theft annually
-- **Average loss per incident:** $8,000 - $25,000
+- **Average loss per incident:** a quoted amount
 - **40% of businesses** never recover from major security incidents
 - **Insurance often doesn't** cover full losses
 
@@ -1474,19 +1474,19 @@ Many small business owners believe professional security is only for large corpo
 
 ### Tiered Security Approach
 
-#### Level 1: Basic Protection ($200-500/month)
+#### Level 1: Basic Protection (a quoted amount-500/month)
 - **Smart alarm system** with monitoring
 - **Basic camera** system (4-6 cameras)
 - **Access control** for main entrances
 - **Emergency response** coordination
 
-#### Level 2: Enhanced Security ($500-1,200/month)
+#### Level 2: Enhanced Security (a quoted amount-1,200/month)
 - **AI-powered cameras** with smart detection
 - **Mobile patrol** services
 - **Advanced access** control system
 - **24/7 monitoring** services
 
-#### Level 3: Comprehensive Protection ($1,200-2,500/month)
+#### Level 3: Comprehensive Protection (a quoted amount-2,500/month)
 - **On-site security** during high-risk periods
 - **Full surveillance** system with analytics
 - **Integrated security** platform
@@ -1549,9 +1549,9 @@ Many small business owners believe professional security is only for large corpo
 - **After-hours protection**
 
 **ROI Example:**
-- **Security investment:** $6,000 annually
-- **Theft reduction:** $15,000 annually
-- **Net benefit:** $9,000 + insurance savings
+- **Security investment:** a quoted amount annually
+- **Theft reduction:** a quoted amount annually
+- **Net benefit:** a quoted amount + insurance savings
 
 ### Restaurants and Bars
 
@@ -1658,8 +1658,8 @@ Many small business owners believe professional security is only for large corpo
 ## Measuring Security ROI
 
 ### Direct Cost Savings
-- **Theft prevention** (average $15,000 annually)
-- **Vandalism reduction** (average $5,000 annually)
+- **Theft prevention** (average a quoted amount annually)
+- **Vandalism reduction** (average a quoted amount annually)
 - **Insurance premium** savings (10-25%)
 - **Emergency response** cost avoidance
 
@@ -1683,7 +1683,7 @@ Most small businesses see positive ROI within:
 - **Budget allocation** recommendations
 - **Implementation timeline** development
 
-### Phase 2: Essential Protection ($200-500/month)
+### Phase 2: Essential Protection (a quoted amount-500/month)
 - **Basic alarm** system with monitoring
 - **Strategic camera** placement
 - **Access control** for main entrances
@@ -1729,7 +1729,7 @@ Most small businesses see positive ROI within:
 - **Zero theft** incidents in 18 months
 - **Improved customer** confidence
 - **Insurance premium** reduction
-- **Total cost:** $450/month
+- **Total cost:** a quoted amount
 
 ### Case Study: Professional Office
 **Challenge:** After-hours security, client confidentiality
@@ -1743,7 +1743,7 @@ Most small businesses see positive ROI within:
 - **Enhanced professional** image
 - **Client confidence** improvement
 - **No security** incidents
-- **Total cost:** $320/month
+- **Total cost:** a quoted amount
 
 ## Conclusion
 
@@ -2337,20 +2337,20 @@ Traditional lock-and-key security is becoming obsolete in modern workplaces. Acc
 ## Cost-Benefit Analysis
 
 ### Initial Investment
-- **Basic system:** $2,000 - $10,000
-- **Mid-range system:** $10,000 - $25,000
-- **Enterprise system:** $25,000 - $100,000+
+- **Basic system:** a quoted amount
+- **Mid-range system:** a quoted amount
+- **Enterprise system:** a quoted amount
 - **Installation costs:** 20-30% of equipment cost
 
 ### Ongoing Costs
-- **Software licensing:** $50 - $200 per door annually
-- **Maintenance:** $500 - $2,000 annually
-- **Credential replacement:** $5 - $25 per card
-- **System updates:** $1,000 - $5,000 every 3-5 years
+- **Software licensing:** a quoted amount per door annually
+- **Maintenance:** a quoted amount annually
+- **Credential replacement:** a quoted amount per card
+- **System updates:** a quoted amount every 3-5 years
 
 ### Return on Investment
-- **Key replacement** savings: $500 - $2,000 annually
-- **Security incident** prevention: $5,000 - $50,000+
+- **Key replacement** savings: a quoted amount annually
+- **Security incident** prevention: a quoted amount
 - **Insurance premium** reductions: 5-15%
 - **Productivity improvements:** 2-5% through better security
 
@@ -2604,10 +2604,10 @@ A Fort McMurray electronics retailer installed Stigg's AI-enhanced cameras acros
 - **Customer confidence** increased with visible security
 
 ### ROI Achievement
-- **System cost:** $12,000 initial investment
-- **Prevented losses:** $45,000 in first year
-- **Insurance savings:** $1,800 annually
-- **Net benefit:** $34,800 first year
+- **System cost:** a quoted amount initial investment
+- **Prevented losses:** a quoted amount in first year
+- **Insurance savings:** a quoted amount annually
+- **Net benefit:** a quoted amount first year
 
 ## 6. Integration with Human Security Teams
 
@@ -2935,15 +2935,15 @@ Modern AI security processes information locally:
 ## Cost and ROI Analysis
 
 ### AI Security Investment
-- **Camera upgrades:** $500 - $2,000 per camera
-- **AI software:** $50 - $200 per camera monthly
-- **Processing hardware:** $2,000 - $10,000
-- **Installation and setup:** $5,000 - $20,000
-- **Training and support:** $2,000 - $8,000
+- **Camera upgrades:** a quoted amount per camera
+- **AI software:** a quoted amount per camera monthly
+- **Processing hardware:** a quoted amount
+- **Installation and setup:** a quoted amount
+- **Training and support:** a quoted amount
 
 ### Return on Investment
-- **False alarm** reduction saves $2,000 - $10,000 annually
-- **Theft prevention** saves $10,000 - $100,000+ annually
+- **False alarm** reduction saves a quoted amount annually
+- **Theft prevention** saves a quoted amount annually
 - **Insurance premium** reductions: 10-25%
 - **Operational efficiency** improvements: 5-15%
 - **Staff productivity** gains through enhanced safety

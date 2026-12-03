@@ -249,7 +249,7 @@ What security concerns can I help you address today?`;
       <div className="fixed bottom-4 right-4 z-50">
         <button
           onClick={() => setIsOpen(true)}
-          className="bg-stigg-red text-white p-4 rounded-full shadow-lg hover:bg-stigg-red-dark transition-colors group"
+          className="bg-stigg-red text-white p-4 rounded-full shadow-lg hover:bg-stigg-red-hover transition-colors group"
         >
           <MessageCircle className="h-6 w-6" />
           <div className="absolute -top-2 -left-2 bg-blue-500 text-white text-xs rounded-full w-6 h-6 flex items-center justify-center animate-pulse">
@@ -270,7 +270,7 @@ What security concerns can I help you address today?`;
           </div>
           <div>
             <h3 className="font-semibold">AI Security Expert</h3>
-            <p className="text-sm text-blue-100">AI assistant</p>
+            <p className="text-sm text-white/80">AI assistant</p>
           </div>
         </div>
         <button
@@ -406,7 +406,7 @@ What security concerns can I help you address today?`;
               <button
                 onClick={handleLeadCapture}
                 disabled={!leadData.email}
-                className="flex-1 bg-stigg-red text-white py-2 px-4 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors disabled:opacity-50"
+                className="flex-1 bg-stigg-red text-white py-2 px-4 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors disabled:opacity-50"
               >
                 Connect Me
               </button>
@@ -437,7 +437,7 @@ What security concerns can I help you address today?`;
           <button
             onClick={handleSendMessage}
             disabled={!inputMessage.trim() || isLoading}
-            className="bg-stigg-red text-white p-2 rounded-lg hover:bg-stigg-red-dark transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+            className="bg-stigg-red text-white p-2 rounded-lg hover:bg-stigg-red-hover transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
           >
             <Send className="h-4 w-4" />
           </button>
@@ -447,21 +447,21 @@ What security concerns can I help you address today?`;
         <div className="flex justify-center space-x-4 mt-3 text-xs">
           <a
             href="tel:1-587-644-4644"
-            className="flex items-center text-stigg-red hover:text-stigg-red-dark transition-colors"
+            className="flex items-center text-stigg-red hover:text-stigg-red-hover transition-colors"
           >
             <Phone className="h-3 w-3 mr-1" />
             Call Now
           </a>
           <a
             href="mailto:admin@stigg.ca"
-            className="flex items-center text-stigg-red hover:text-stigg-red-dark transition-colors"
+            className="flex items-center text-stigg-red hover:text-stigg-red-hover transition-colors"
           >
             <Mail className="h-3 w-3 mr-1" />
             Email
           </a>
           <button
             onClick={() => setShowLeadCapture(true)}
-            className="flex items-center text-stigg-red hover:text-stigg-red-dark transition-colors"
+            className="flex items-center text-stigg-red hover:text-stigg-red-hover transition-colors"
           >
             <Calendar className="h-3 w-3 mr-1" />
             Schedule

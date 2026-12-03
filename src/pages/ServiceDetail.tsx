@@ -255,24 +255,22 @@ export const ServiceDetail: React.FC = () => {
               <h1 className="text-4xl md:text-5xl font-bold mb-6">
                 {service.title}
               </h1>
-              <p className="text-xl text-blue-100 mb-8">
+              <p className="text-xl text-white/80 mb-8">
                 {service.description}
               </p>
               <Link
                 to="/quote"
-                className="bg-white text-stigg-red px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-colors inline-flex items-center"
+                className="btn bg-white text-stigg-red hover:bg-stigg-bg-subtle"
               >
                 Get Your Free Quote Today - Response Within 2 Hours
                 <ArrowRight className="ml-2 h-5 w-5" />
               </Link>
             </div>
-            <div>
+            <div className="media-grade h-80">
               <img
                 src={service.image}
                 alt={service.title}
-                className="rounded-lg shadow-xl w-full h-80 object-cover object-center"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-lg"></div>
             </div>
           </div>
         </div>
@@ -291,7 +289,7 @@ export const ServiceDetail: React.FC = () => {
               </div>
               <a
                 href={service.cyberLink.href}
-                className="bg-stigg-red text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-stigg-red-dark transition-colors inline-flex items-center shadow-lg flex-shrink-0"
+                className="btn"
               >
                 {service.cyberLink.label}
                 <ArrowRight className="ml-2 h-5 w-5" />
@@ -396,13 +394,13 @@ export const ServiceDetail: React.FC = () => {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h2 className="text-3xl font-bold mb-4">Ready to Get Started?</h2>
-            <p className="text-xl text-blue-100 mb-8">
+            <p className="text-xl text-white/80 mb-8">
               Contact us today to discuss your security needs and receive a customized quote.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link
                 to="/quote"
-                className="bg-white text-stigg-red px-8 py-4 rounded-full text-lg font-semibold hover:bg-gray-100 transition-colors inline-flex items-center justify-center"
+                className="btn bg-white text-stigg-red hover:bg-stigg-bg-subtle"
               >
                 Get Your Free Quote Today - Response Within 2 Hours
                 <ArrowRight className="ml-2 h-5 w-5" />

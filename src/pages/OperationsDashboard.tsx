@@ -110,7 +110,7 @@ export const OperationsDashboard: React.FC = () => {
     if (diff < 0) {
       const hoursOverdue = Math.abs(Math.floor(diff / (1000 * 60 * 60)));
       const minutesOverdue = Math.abs(Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60)));
-      return { text: `${hoursOverdue}h ${minutesOverdue}m OVERDUE`, color: 'text-red-600', overdue: true };
+      return { text: `${hoursOverdue}h ${minutesOverdue}m OVERDUE`, color: 'text-stigg-red', overdue: true };
     }
 
     const hours = Math.floor(diff / (1000 * 60 * 60));
@@ -171,11 +171,11 @@ export const OperationsDashboard: React.FC = () => {
           <div className="bg-white rounded-lg shadow p-6">
             <div className="flex items-center">
               <div className="bg-red-100 p-3 rounded-full">
-                <AlertCircle className="h-6 w-6 text-red-600" />
+                <AlertCircle className="h-6 w-6 text-stigg-red" />
               </div>
               <div className="ml-4">
                 <p className="text-sm text-gray-600">Overdue SLA</p>
-                <p className="text-2xl font-bold text-red-600">{stats.overdueQuotes}</p>
+                <p className="text-2xl font-bold text-stigg-red">{stats.overdueQuotes}</p>
               </div>
             </div>
           </div>
@@ -299,7 +299,7 @@ export const OperationsDashboard: React.FC = () => {
                           <div className="ml-4 flex flex-col space-y-2">
                             <a
                               href={`mailto:${quote.email}`}
-                              className="bg-stigg-red text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-stigg-red-dark transition-colors text-center"
+                              className="bg-stigg-red text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-stigg-red-hover transition-colors text-center"
                             >
                               Send Quote
                             </a>
@@ -371,7 +371,7 @@ export const OperationsDashboard: React.FC = () => {
                         <div className="ml-4 flex flex-col space-y-2">
                           <a
                             href={`mailto:${lead.email}`}
-                            className="bg-stigg-red text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-stigg-red-dark transition-colors text-center"
+                            className="bg-stigg-red text-white px-4 py-2 rounded-lg text-sm font-semibold hover:bg-stigg-red-hover transition-colors text-center"
                           >
                             Contact Lead
                           </a>

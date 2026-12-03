@@ -47,7 +47,7 @@ class StiggAIAssistant {
         name: 'Security Guard Services',
         description: 'Professional licensed security personnel',
         features: ['24/7 availability', 'Licensed officers', 'Mobile patrols', 'Access control'],
-        pricing: 'Starting from $25/hour',
+        pricing: 'Quoted by the hour',
         deploymentTime: '2-4 hours for emergency, 24-48 hours for planned'
       },
       'surveillance': {
@@ -82,7 +82,7 @@ class StiggAIAssistant {
       construction: {
         commonConcerns: ['Equipment theft', 'Vandalism', 'Unauthorized access', 'Safety compliance'],
         recommendedServices: ['mobile-patrols', 'surveillance', 'virtual-guard'],
-        caseStudies: ['Protected $2M in equipment', 'Zero theft incidents over 18 months']
+        caseStudies: ['Protected major equipment on site', 'Zero theft incidents over 18 months']
       },
       healthcare: {
         commonConcerns: ['Patient safety', 'Controlled access', 'Emergency response', 'PIPEDA compliance'],
