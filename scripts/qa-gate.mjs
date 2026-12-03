@@ -135,16 +135,19 @@ async function checkPreview(base) {
   try {
     while (queue.length && seen.size < 40) {
       const next = queue.shift();
-      const pageUrl = new URL(next, base).href;
-      if (seen.has(pageUrl)) continue;
-      seen.add(pageUrl);
+      const pageUrl = new URL(next, base);
+      const share = new URL(base).searchParams.get('_vercel_share');
+      if (share) pageUrl.searchParams.set('_vercel_share', share);
+      const href = pageUrl.href;
+      if (seen.has(href)) continue;
+      seen.add(href);
 
       for (const width of widths) {
         await page.setViewportSize({ width, height: 900 });
-        const response = await page.goto(pageUrl, { waitUntil: 'networkidle', timeout: 30000 });
+        const response = await page.goto(href, { waitUntil: 'networkidle', timeout: 30000 });
         const status = response ? response.status() : 0;
         if (status !== 200) {
-          fail('link', `${pageUrl} returned ${status} at ${width}px`);
+          fail('link', `${href} returned ${status} at ${width}px`);
           continue;
         }
 
@@ -154,7 +157,7 @@ async function checkPreview(base) {
             clientWidth: document.documentElement.clientWidth,
           }));
           if (box.scrollWidth > box.clientWidth + 1) {
-            fail('overflow', `${pageUrl} overflows at 390px (${box.scrollWidth} > ${box.clientWidth})`);
+            fail('overflow', `${href} overflows at 390px (${box.scrollWidth} > ${box.clientWidth})`);
           }
         }
 
@@ -169,27 +172,30 @@ async function checkPreview(base) {
 
         const years = [...found.footer.matchAll(/©\s*(\d{4})/g)].map((item) => item[1]);
         if (years.length === 0 || years.some((item) => item !== year)) {
-          fail('copyright', `${pageUrl} footer copyright is not ${year}`);
+          fail('copyright', `${href} footer copyright is not ${year}`);
         }
 
-        for (const href of found.links) {
-          if (!href || href.startsWith('#') || href.startsWith('mailto:') || href.startsWith('tel:')) continue;
-          if (!sameOrigin(href, pageUrl)) continue;
-          const absolute = new URL(href, pageUrl);
+        for (const link of found.links) {
+          if (!link || link.startsWith('#') || link.startsWith('mailto:') || link.startsWith('tel:')) continue;
+          if (!sameOrigin(link, href)) continue;
+          const absolute = new URL(link, pageUrl);
           absolute.hash = '';
-          if (!seen.has(absolute.href) && !queue.includes(`${absolute.pathname}${absolute.search}`)) {
-            queue.push(`${absolute.pathname}${absolute.search}`);
+          absolute.searchParams.delete('_vercel_share');
+          const pathOnly = `${absolute.pathname}${absolute.search}`;
+          if (!seen.has(absolute.href) && !queue.includes(pathOnly)) {
+            queue.push(pathOnly);
           }
         }
 
         const images = [...new Set(found.images.filter(Boolean))];
         for (const src of images) {
           if (!sameOrigin(src, pageUrl)) continue;
-          const imageUrl = new URL(src, pageUrl).href;
-          const imageResponse = await page.request.get(imageUrl);
+          const imageUrl = new URL(src, pageUrl);
+          if (share) imageUrl.searchParams.set('_vercel_share', share);
+          const imageResponse = await page.request.get(imageUrl.href);
           const type = imageResponse.headers()['content-type'] || '';
           if (imageResponse.status() !== 200 || type.includes('text/html')) {
-            fail('image', `${imageUrl} on ${pageUrl} returned ${imageResponse.status()} ${type || 'without an image type'}`);
+            fail('image', `${imageUrl.href} on ${href} returned ${imageResponse.status()} ${type || 'without an image type'}`);
           }
         }
       }
