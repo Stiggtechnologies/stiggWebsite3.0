@@ -76,6 +76,13 @@ export const About: React.FC = () => {
                 our reputation on unwavering commitment to our clients' safety and security. Our team combines 
                 decades of experience with cutting-edge technology to deliver comprehensive protection solutions.
               </p>
+              <p className="text-lg text-gray-600 mb-6">
+                Stigg now offers cybersecurity through{' '}
+                <a href="https://cyber.stigg.ca" className="text-stigg-red font-semibold hover:text-stigg-red-dark">
+                  Stigg Cyber
+                </a>
+                , serving clients across Canada.
+              </p>
               <div className="space-y-4">
                 <div className="flex items-center">
                   <CheckCircle className="h-5 w-5 text-green-500 mr-3" />

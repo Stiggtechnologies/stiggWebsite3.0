@@ -157,18 +157,25 @@ export const ServiceDetail: React.FC = () => {
       ]
     },
     'it-support': {
-      title: 'IT Support & Infrastructure',
-      seoTitle: 'Business IT Support Services | Network Security & Data Protection',
-      seoDescription: 'Keep your business secure with managed IT services, firewalls, data backup, and cybersecurity solutions. Serving Alberta-based SMEs.',
-      description: 'Comprehensive IT solutions and cybersecurity services designed to protect your digital assets and ensure business continuity.',
+      title: 'Business IT Support',
+      seoTitle: 'Business IT Support Services',
+      seoDescription: 'Day-to-day IT support for Alberta businesses. Stigg Cyber serves clients across Canada with penetration testing and 24/7 monitoring.',
+      description: 'Business IT support that keeps your computers, network, and backups working. Stigg Cyber serves clients across Canada with penetration testing and 24/7 monitoring.',
       image: assets.services.itSupport.main,
       gallery: assets.services.itSupport.gallery,
+      cyberLink: {
+        title: 'Cybersecurity through Stigg Cyber',
+        body: 'Stigg Cyber serves clients across Canada. This page covers business technology: help when a computer, network, or backup needs attention. Penetration testing and 24/7 monitoring, plus ISO 27001 consulting and compliance, are offered through Stigg Cyber, together with red team, vulnerability management, and network security.',
+        note: '24/7 monitoring includes a choice of data storage location, and pricing depends on the location chosen. That location can be Canada, or Europe, Ukraine, or another region.',
+        href: 'https://cyber.stigg.ca',
+        label: 'Visit Stigg Cyber'
+      },
       benefits: [
-        'Proactive cybersecurity threat monitoring',
-        'Network security assessment and hardening',
-        'Data backup and disaster recovery solutions',
-        'Employee cybersecurity training programs',
-        '24/7 IT support and emergency response'
+        'Help with computers, software, and user accounts',
+        'Network setup, maintenance, and troubleshooting',
+        'Data backup and recovery',
+        'On-site and remote support for Alberta businesses',
+        '24/7 IT support when something urgent breaks'
       ],
       clientTypes: [
         'Small to medium-sized businesses',
@@ -179,28 +186,28 @@ export const ServiceDetail: React.FC = () => {
         'Non-profit organizations'
       ],
       process: [
-        'Comprehensive IT security assessment',
-        'Risk analysis and vulnerability identification',
-        'Security solution implementation',
-        'Staff training and policy development',
-        'Ongoing monitoring and maintenance'
+        'A conversation about how your business uses its technology',
+        'A look at devices, networks, and backups',
+        'Setup or repair of the systems you rely on',
+        'A straightforward handover for your staff',
+        'Ongoing support when you need it'
       ],
       faqs: [
         {
-          question: 'What cybersecurity services do you offer?',
-          answer: 'We provide firewall management, antivirus solutions, email security, network monitoring, vulnerability assessments, and employee training programs to protect against cyber threats.'
+          question: 'What does business IT support include?',
+          answer: 'Day-to-day help with computers, software, user accounts, networks, and backups, and someone to call when a system stops working. It does not include penetration testing, 24/7 monitoring, ISO 27001, or compliance work. Stigg Cyber serves clients across Canada for those services.'
         },
         {
           question: 'Do you provide 24/7 IT support?',
-          answer: 'Yes, we offer round-the-clock IT support with emergency response capabilities. Our team can remotely diagnose and resolve many issues immediately.'
+          answer: 'Yes. Business IT support includes round-the-clock help for urgent technology problems. Our team can remotely diagnose and resolve many issues immediately. Call 1-587-644-4644 or email admin@stigg.ca.'
         },
         {
           question: 'How do you handle data backup and recovery?',
-          answer: 'We implement automated backup systems with both local and cloud storage options. Our disaster recovery plans ensure minimal downtime and data loss in case of system failures.'
+          answer: 'We set up backups so your files can be restored if a computer fails or files are lost. We will walk through what is backed up, where copies are kept, and how a restore works before you rely on it.'
         },
         {
-          question: 'Can you help with compliance requirements?',
-          answer: 'Absolutely. We assist with various compliance requirements including PIPEDA, industry-specific regulations, and can help implement necessary security controls and documentation.'
+          question: 'Where do I go for penetration testing, 24/7 monitoring, ISO 27001, or compliance?',
+          answer: 'Stigg Cyber serves clients across Canada for those services, at cyber.stigg.ca. 24/7 monitoring includes a choice of data storage location, and pricing depends on the location chosen. This page stays with business IT support. You can still reach Stigg at admin@stigg.ca, 1-587-644-4644, or the quote form.'
         }
       ]
     }
@@ -270,6 +277,29 @@ export const ServiceDetail: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {'cyberLink' in service && service.cyberLink && (
+        <section className="py-12 bg-gray-900 text-white">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col lg:flex-row items-start lg:items-center justify-between gap-6">
+              <div className="lg:flex-1">
+                <h2 className="text-2xl md:text-3xl font-bold mb-3">{service.cyberLink.title}</h2>
+                <p className="text-lg text-gray-200">{service.cyberLink.body}</p>
+                {service.cyberLink.note && (
+                  <p className="text-sm text-gray-300 mt-3">{service.cyberLink.note}</p>
+                )}
+              </div>
+              <a
+                href={service.cyberLink.href}
+                className="bg-stigg-red text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-stigg-red-dark transition-colors inline-flex items-center shadow-lg flex-shrink-0"
+              >
+                {service.cyberLink.label}
+                <ArrowRight className="ml-2 h-5 w-5" />
+              </a>
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Benefits Section */}
       <section className="py-16">

@@ -31,8 +31,8 @@ export const Home: React.FC = () => {
     },
     {
       icon: Zap,
-      title: 'IT Support & Infrastructure',
-      description: 'Comprehensive IT solutions and cybersecurity services',
+      title: 'Business IT Support',
+      description: 'Day-to-day help with computers, networks, and backups for your business',
       link: '/services/it-support'
     },
     {
@@ -206,6 +206,51 @@ export const Home: React.FC = () => {
                 </Link>
               </div>
             ))}
+          </div>
+
+          {/* Cybersecurity — Stigg Cyber */}
+          <div className="mt-8 bg-white rounded-lg shadow-lg p-8 hover:shadow-xl transition-shadow">
+            <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+              <div className="lg:col-span-1 flex justify-center lg:justify-start">
+                <div className="bg-red-100 text-stigg-red w-20 h-20 rounded-lg flex items-center justify-center">
+                  <Shield className="h-10 w-10" />
+                </div>
+              </div>
+              <div className="lg:col-span-8">
+                <h3 className="text-2xl font-semibold mb-2">Cybersecurity</h3>
+                <p className="text-text-secondary mb-4">
+                  Stigg Cyber serves clients across Canada. Penetration testing and 24/7 monitoring are offered there, with the services below, separate from day-to-day business IT support.
+                </p>
+                <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  {[
+                    'Penetration testing',
+                    'Red team',
+                    'Vulnerability management',
+                    '24/7 monitoring and response',
+                    'ISO 27001 consulting',
+                    'Network security',
+                    'Compliance'
+                  ].map((offering) => (
+                    <li key={offering} className="flex items-start text-text-secondary">
+                      <CheckCircle className="h-5 w-5 text-stigg-red mr-2 mt-0.5 flex-shrink-0" />
+                      <span>{offering}</span>
+                    </li>
+                  ))}
+                </ul>
+                <p className="text-sm text-text-muted mt-4">
+                  24/7 monitoring includes a choice of data storage location, and pricing depends on the location chosen. That location can be Canada, or Europe, Ukraine, or another region.
+                </p>
+              </div>
+              <div className="lg:col-span-3 flex justify-center lg:justify-end lg:pt-1">
+                <a
+                  href="https://cyber.stigg.ca"
+                  className="bg-stigg-red text-white px-6 py-3 rounded-full font-semibold hover:bg-stigg-red-dark transition-colors inline-flex items-center shadow-sm"
+                >
+                  Visit Stigg Cyber
+                  <ArrowRight className="ml-2 h-5 w-5" />
+                </a>
+              </div>
+            </div>
           </div>
 
           {/* Secure Transport - Full Width Card */}

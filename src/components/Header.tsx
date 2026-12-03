@@ -11,7 +11,7 @@ export const Header: React.FC = () => {
     { id: 'security-guards', name: 'Security Guard Services', path: '/services/security-guards' },
     { id: 'surveillance', name: 'Surveillance & Alarm Systems', path: '/services/surveillance' },
     { id: 'virtual-guard', name: 'Virtual Security Guard', path: '/services/virtual-guard' },
-    { id: 'it-support', name: 'IT Support', path: '/services/it-support' },
+    { id: 'it-support', name: 'Business IT Support', path: '/services/it-support' },
     { id: 'secure-transport', name: 'Secure Transport (High-Value Goods)', path: '/services/secure-transport-high-value-goods' }
   ];
 

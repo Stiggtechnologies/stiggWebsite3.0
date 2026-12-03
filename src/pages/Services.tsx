@@ -51,14 +51,14 @@ export const Services: React.FC = () => {
     {
       id: 'it-support',
       icon: Zap,
-      title: 'IT Support & Infrastructure',
-      description: 'Comprehensive IT solutions and cybersecurity services for your business.',
+      title: 'Business IT Support',
+      description: 'Day-to-day technology help for your business. Stigg Cyber serves clients across Canada with penetration testing and 24/7 monitoring, plus ISO 27001 and compliance. Monitoring storage can be in Canada, or in Europe, Ukraine, or another region, and pricing depends on that location.',
       features: [
-        'Network security assessment',
-        'Firewall configuration and management',
-        'Cybersecurity training',
+        'Help with computers, software, and user accounts',
+        'Network setup, maintenance, and troubleshooting',
         'Data backup and recovery',
-        'IT infrastructure consulting'
+        'On-site and remote support',
+        'A direct link to Stigg Cyber, which serves clients across Canada'
       ],
       image: getServiceImage('it-support')
     },
@@ -142,6 +142,15 @@ export const Services: React.FC = () => {
                     >
                       Get Quote
                     </Link>
+                    {service.id === 'it-support' && (
+                      <a
+                        href="https://cyber.stigg.ca"
+                        className="border-2 border-stigg-red text-stigg-red px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red hover:text-white transition-colors inline-flex items-center justify-center"
+                      >
+                        Stigg Cyber
+                        <ArrowRight className="ml-2 h-5 w-5" />
+                      </a>
+                    )}
                   </div>
                 </div>
                 <div className={index % 2 === 1 ? 'lg:col-start-1' : ''}>

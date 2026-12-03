@@ -23,8 +23,8 @@ export const CertificationBadges: React.FC = () => {
     },
     {
       icon: Star,
-      title: 'ISO Certified',
-      description: 'Quality management standards',
+      title: 'Quality management standards',
+      description: 'Our ISO credential covers quality management. It is not an information-security certification.',
       color: 'bg-yellow-100 text-yellow-600'
     }
   ];

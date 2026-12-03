@@ -233,7 +233,7 @@ export const Quote: React.FC = () => {
                         <option value="security-guards">Security Guard Services</option>
                         <option value="surveillance">Surveillance & Alarm Systems</option>
                         <option value="virtual-guard">Virtual Security Guard</option>
-                        <option value="it-support">IT Support & Infrastructure</option>
+                        <option value="it-support">Business IT Support</option>
                         <option value="secure-transport">Secure Transport of High-Value Goods</option>
                         <option value="multiple">Multiple Services</option>
                       </select>

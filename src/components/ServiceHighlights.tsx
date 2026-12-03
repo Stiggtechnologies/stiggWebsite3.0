@@ -27,11 +27,11 @@ export const ServiceHighlights: React.FC = () => {
       stats: 'HD Monitoring Systems'
     },
     {
-      title: 'IT Security Solutions',
-      description: 'Comprehensive cybersecurity and network protection for your business.',
+      title: 'Business IT Support',
+      description: 'Day-to-day help with computers, networks, and backups for your business.',
       image: assets.services.itSupport.main,
       link: '/services/it-support',
-      stats: 'Expert IT Support'
+      stats: 'Day-to-day IT'
     }
   ];
 

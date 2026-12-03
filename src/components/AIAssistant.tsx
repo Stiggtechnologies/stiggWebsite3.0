@@ -85,7 +85,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
         'security-guards': 'Security Guard Services',
         'surveillance': 'Surveillance & Alarm Systems',
         'virtual-guard': 'Virtual Security Guard',
-        'it-support': 'IT Support & Infrastructure'
+        'it-support': 'Business IT Support'
       };
       
       const serviceName = serviceNames[serviceType as keyof typeof serviceNames];
@@ -97,7 +97,7 @@ export const AIAssistant: React.FC<AIAssistantProps> = ({
 • Security guard services and mobile patrols
 • Surveillance and alarm systems
 • Virtual security guard solutions
-• IT support and cybersecurity
+• Business IT support, and cybersecurity through Stigg Cyber
 
 What security concerns can I help you address today?`;
   };
@@ -126,10 +126,10 @@ What security concerns can I help you address today?`;
       ];
     } else if (serviceType === 'it-support') {
       return [
-        'What cybersecurity services do you provide?',
+        'What does business IT support include?',
         'Do you offer 24/7 IT support?',
-        'How do you protect against ransomware?',
-        'Can you help with compliance requirements?'
+        'How do backups and recovery work?',
+        'Where do I go for penetration testing or ISO 27001?'
       ];
     }
 
