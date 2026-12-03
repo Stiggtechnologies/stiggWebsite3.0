@@ -51,7 +51,6 @@ export const SEOHead: React.FC<SEOHeadProps> = ({
         {"@type": "City", "name": "Red Deer"},
         {"@type": "City", "name": "Grande Prairie"}
       ],
-      "priceRange": "$$",
       "sameAs": [
         "https://www.facebook.com/stiggsecurity",
         "https://www.linkedin.com/company/stigg-security"

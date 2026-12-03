@@ -73,7 +73,7 @@ export const BlogPost: React.FC = () => {
           <p className="text-lg text-gray-600 mb-8">The blog post you're looking for doesn't exist.</p>
           <Link
             to="/blog"
-            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center"
+            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors inline-flex items-center"
           >
             <ArrowLeft className="mr-2 h-5 w-5" />
             Back to Blog
@@ -109,10 +109,10 @@ export const BlogPost: React.FC = () => {
       <BlogEngagement post={post} onEngagement={handleEngagement} />
       
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <nav className="mb-6">
-            <Link to="/blog" className="text-blue-200 hover:text-white inline-flex items-center">
+            <Link to="/blog" className="text-white/80 hover:text-white inline-flex items-center">
               <ArrowLeft className="mr-2 h-4 w-4" />
               Back to Blog
             </Link>
@@ -122,7 +122,7 @@ export const BlogPost: React.FC = () => {
             <span className="bg-white bg-opacity-20 text-white px-3 py-1 rounded-full text-sm font-medium mr-3">
               {post.category}
             </span>
-            <span className="text-blue-200 text-sm">
+            <span className="text-white/80 text-sm">
               {post.readTime} minute read
             </span>
           </div>
@@ -131,7 +131,7 @@ export const BlogPost: React.FC = () => {
             {post.title}
           </h1>
           
-          <div className="flex items-center text-blue-100 space-x-6">
+          <div className="flex items-center text-white/80 space-x-6">
             <div className="flex items-center">
               <User className="h-5 w-5 mr-2" />
               <span>{post.author}</span>
@@ -176,7 +176,7 @@ export const BlogPost: React.FC = () => {
                 {post.tags.map((tag, index) => (
                   <span
                     key={index}
-                    className="bg-blue-50 text-blue-700 px-3 py-1 rounded-full text-sm font-medium hover:bg-blue-100 transition-colors"
+                    className="bg-stigg-bg-subtle text-stigg-navy px-3 py-1 rounded-lg text-sm font-medium hover:bg-stigg-navy hover:text-white transition-colors"
                   >
                     {tag}
                   </span>
@@ -258,7 +258,7 @@ export const BlogPost: React.FC = () => {
                     </p>
                     <Link
                       to={`/blog/${relatedPost.slug}`}
-                      className="text-stigg-red hover:text-stigg-red-dark font-semibold text-sm inline-flex items-center"
+                      className="text-stigg-red hover:text-stigg-red-hover font-semibold text-sm inline-flex items-center"
                     >
                       Read More
                       <ArrowLeft className="ml-1 h-4 w-4 rotate-180" />
@@ -284,7 +284,7 @@ function formatBlogContent(content: string): string {
     .replace(/^#### (.*$)/gm, '<h4 class="text-lg font-semibold text-gray-900 mb-2 mt-4 scroll-mt-20">$1</h4>')
     
     // Convert markdown links to HTML
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-stigg-red hover:text-stigg-red-dark underline font-medium">$1</a>')
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2" class="text-stigg-red hover:text-stigg-red-hover underline font-medium">$1</a>')
     
     // Convert markdown bold to HTML
     .replace(/\*\*(.*?)\*\*/g, '<strong class="font-bold text-gray-900">$1</strong>')

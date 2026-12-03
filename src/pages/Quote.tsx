@@ -81,11 +81,11 @@ export const Quote: React.FC = () => {
           <p className="text-gray-600 mb-6">
             Thank you for your interest in our security services. Our team will review your request and contact you within 2 hours as promised.
           </p>
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mb-6">
-            <p className="text-blue-800 text-sm">
+          <div className="bg-stigg-bg-subtle border border-black/10 rounded-lg p-4 mb-6">
+            <p className="text-stigg-navy text-sm">
               <strong>What happens next:</strong>
             </p>
-            <ul className="text-blue-700 text-sm mt-2 space-y-1">
+            <ul className="text-stigg-ink text-sm mt-2 space-y-1">
               <li>✅ Confirmation email sent to your inbox</li>
               <li>🔄 Security specialist assigned (within 15 minutes)</li>
               <li>📋 Initial assessment completed (within 1 hour)</li>
@@ -93,11 +93,11 @@ export const Quote: React.FC = () => {
             </ul>
           </div>
           <div className="space-y-3">
-            <div className="flex items-center justify-center text-blue-600">
+            <div className="flex items-center justify-center text-stigg-navy">
               <Phone className="h-5 w-5 mr-2" />
               <span>1-587-644-4644</span>
             </div>
-            <div className="flex items-center justify-center text-blue-600">
+            <div className="flex items-center justify-center text-stigg-navy">
               <Mail className="h-5 w-5 mr-2" />
               <span>admin@stigg.ca</span>
             </div>
@@ -116,13 +116,13 @@ export const Quote: React.FC = () => {
         canonicalUrl="/quote"
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Get Your Free Security Quote Today
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto">
               Tell us about your security needs and we'll respond within 2 hours with a customized solution. 100% Satisfaction Guaranteed.
             </p>
           </div>
@@ -233,7 +233,7 @@ export const Quote: React.FC = () => {
                         <option value="security-guards">Security Guard Services</option>
                         <option value="surveillance">Surveillance & Alarm Systems</option>
                         <option value="virtual-guard">Virtual Security Guard</option>
-                        <option value="it-support">IT Support & Infrastructure</option>
+                        <option value="it-support">Business IT Support</option>
                         <option value="secure-transport">Secure Transport of High-Value Goods</option>
                         <option value="multiple">Multiple Services</option>
                       </select>
@@ -291,11 +291,11 @@ export const Quote: React.FC = () => {
                         className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-stigg-red"
                       >
                         <option value="">Select budget range</option>
-                        <option value="under-5k">Under $5,000</option>
-                        <option value="5k-15k">$5,000 - $15,000</option>
-                        <option value="15k-30k">$15,000 - $30,000</option>
-                        <option value="30k-50k">$30,000 - $50,000</option>
-                        <option value="over-50k">Over $50,000</option>
+                        <option value="under-5k">Smaller scope</option>
+                        <option value="5k-15k">Modest scope</option>
+                        <option value="15k-30k">Mid-size scope</option>
+                        <option value="30k-50k">Larger scope</option>
+                        <option value="over-50k">Extensive scope</option>
                       </select>
                     </div>
                     <div>
@@ -336,7 +336,7 @@ export const Quote: React.FC = () => {
                   <button
                     type="submit"
                     disabled={isAutomating}
-                    className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-800 transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center"
+                    className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center"
                   >
                     {isAutomating ? (
                       <>

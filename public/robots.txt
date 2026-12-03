@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Disallow: /analytics
+Disallow: /automation-dashboard
+Disallow: /blog-admin
+Disallow: /guard-headshots-review
+Disallow: /newsletter-manager
+Disallow: /operations
+
+Sitemap: https://www.stigg.ca/sitemap.xml

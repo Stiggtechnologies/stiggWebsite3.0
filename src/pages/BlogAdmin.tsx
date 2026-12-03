@@ -76,7 +76,7 @@ export const BlogAdmin: React.FC = () => {
           </div>
           <Link
             to="/blog-admin/new"
-            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center"
+            className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors inline-flex items-center"
           >
             <Plus className="h-5 w-5 mr-2" />
             New Post
@@ -197,7 +197,7 @@ export const BlogAdmin: React.FC = () => {
                           </Link>
                           <button
                             onClick={() => handleDelete(post.id)}
-                            className="text-red-600 hover:text-red-900"
+                            className="text-stigg-red hover:text-red-900"
                             title="Delete"
                           >
                             <Trash2 className="h-4 w-4" />

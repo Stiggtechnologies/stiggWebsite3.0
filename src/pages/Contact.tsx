@@ -79,13 +79,13 @@ export const Contact: React.FC = () => {
         canonicalUrl="/contact"
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Contact Us
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto">
               Get in touch with our security experts. We're here to help protect what matters most to you.
             </p>
           </div>
@@ -96,9 +96,9 @@ export const Contact: React.FC = () => {
       <section className="py-16 bg-gray-50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           {/* Emergency Contact Banner */}
-          <div className="bg-red-600 text-white rounded-lg p-6 mb-12 text-center">
+          <div className="bg-stigg-red text-white rounded-lg p-6 mb-12 text-center">
             <div className="flex items-center justify-center mb-4">
-              <div className="bg-white text-red-600 rounded-full p-3 mr-4">
+              <div className="bg-white text-stigg-red rounded-full p-3 mr-4">
                 <svg className="h-8 w-8" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z" />
                 </svg>
@@ -253,7 +253,7 @@ export const Contact: React.FC = () => {
 
                   <button
                     type="submit"
-                    className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-800 transition-colors"
+                    className="w-full bg-stigg-red text-white py-4 px-6 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors"
                   >
                     Send Message
                   </button>
@@ -265,7 +265,7 @@ export const Contact: React.FC = () => {
             <div className="space-y-8">
               {/* Map Placeholder */}
               <div className="bg-gray-200 rounded-lg overflow-hidden">
-                <div className="h-64 bg-gradient-to-br from-blue-100 to-blue-200 flex items-center justify-center">
+                <div className="h-64 bg-stigg-bg-subtle flex items-center justify-center">
                   <div className="text-center">
                     <MapPin className="h-12 w-12 text-stigg-red mx-auto mb-4" />
                     <h3 className="text-lg font-semibold text-gray-700 mb-2">Service Areas</h3>

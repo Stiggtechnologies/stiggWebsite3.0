@@ -47,7 +47,7 @@ class StiggAIAssistant {
         name: 'Security Guard Services',
         description: 'Professional licensed security personnel',
         features: ['24/7 availability', 'Licensed officers', 'Mobile patrols', 'Access control'],
-        pricing: 'Starting from $25/hour',
+        pricing: 'Quoted by the hour',
         deploymentTime: '2-4 hours for emergency, 24-48 hours for planned'
       },
       'surveillance': {
@@ -65,9 +65,9 @@ class StiggAIAssistant {
         deploymentTime: '3-5 days for setup'
       },
       'it-support': {
-        name: 'IT Support & Infrastructure',
-        description: 'Comprehensive cybersecurity and IT solutions',
-        features: ['Network security', 'Data backup', 'Compliance', '24/7 monitoring'],
+        name: 'Business IT Support',
+        description: 'Day-to-day IT support for computers, networks, and backups. Cybersecurity is offered through Stigg Cyber at https://cyber.stigg.ca.',
+        features: ['Help desk support', 'Network maintenance', 'Data backup', '24/7 IT support'],
         pricing: 'Monthly managed service plans available',
         deploymentTime: '1-2 weeks for full implementation'
       }
@@ -82,7 +82,7 @@ class StiggAIAssistant {
       construction: {
         commonConcerns: ['Equipment theft', 'Vandalism', 'Unauthorized access', 'Safety compliance'],
         recommendedServices: ['mobile-patrols', 'surveillance', 'virtual-guard'],
-        caseStudies: ['Protected $2M in equipment', 'Zero theft incidents over 18 months']
+        caseStudies: ['Protected major equipment on site', 'Zero theft incidents over 18 months']
       },
       healthcare: {
         commonConcerns: ['Patient safety', 'Controlled access', 'Emergency response', 'PIPEDA compliance'],
@@ -288,8 +288,8 @@ class StiggAIAssistant {
       suggestions.push('What are the cost savings vs traditional guards?');
       suggestions.push('Can virtual guards call police directly?');
     } else if (serviceType === 'it-support' || messageLower.includes('cyber')) {
-      suggestions.push('What cybersecurity services do you provide?');
-      suggestions.push('Do you offer 24/7 IT support?');
+      suggestions.push('What does business IT support include?');
+      suggestions.push('Where do I find penetration testing and ISO 27001?');
       suggestions.push('How do you handle data backup?');
     } else {
       // General suggestions

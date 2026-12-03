@@ -28,9 +28,9 @@ export const OperationsShowcase: React.FC = () => {
     {
       icon: Zap,
       title: 'Technical Support',
-      description: 'Expert IT and cybersecurity services',
+      description: 'Business IT support for day-to-day systems',
       image: assets.services.itSupport.main,
-      features: ['Network security', 'System maintenance', 'Emergency support', 'Consultation']
+      features: ['Network maintenance', 'System maintenance', 'Emergency support', 'Consultation']
     }
   ];
 
@@ -71,7 +71,6 @@ export const OperationsShowcase: React.FC = () => {
                   ))}
                 </ul>
               </div>
-              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent"></div>
             </div>
           ))}
         </div>

@@ -80,7 +80,7 @@ export const AIAutomationDashboard: React.FC = () => {
 
   const getPriorityColor = (priority: string) => {
     switch (priority) {
-      case 'hot': return 'text-red-600 bg-red-100';
+      case 'hot': return 'text-stigg-red bg-red-100';
       case 'warm': return 'text-yellow-600 bg-yellow-100';
       case 'cold': return 'text-blue-600 bg-blue-100';
       default: return 'text-gray-600 bg-gray-100';
@@ -122,7 +122,7 @@ export const AIAutomationDashboard: React.FC = () => {
               </div>
             </div>
             <div className="flex items-center space-x-4">
-              <button className="bg-stigg-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors flex items-center">
+              <button className="bg-stigg-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors flex items-center">
                 <Settings className="h-4 w-4 mr-2" />
                 Configure
               </button>
@@ -157,7 +157,7 @@ export const AIAutomationDashboard: React.FC = () => {
                 <tab.icon className="h-4 w-4 mr-2" />
                 {tab.label}
                 {tab.id === 'tasks' && humanTasks.length > 0 && (
-                  <span className="ml-2 bg-red-100 text-red-600 text-xs px-2 py-1 rounded-full">
+                  <span className="ml-2 bg-red-100 text-stigg-red text-xs px-2 py-1 rounded-full">
                     {humanTasks.length}
                   </span>
                 )}
@@ -436,7 +436,7 @@ export const AIAutomationDashboard: React.FC = () => {
                           </button>
                           <button
                             onClick={() => handleTaskApproval(task.id, false)}
-                            className="bg-red-600 text-white px-3 py-1 rounded text-sm font-medium hover:bg-red-700 transition-colors"
+                            className="bg-stigg-red text-white px-3 py-1 rounded text-sm font-medium hover:bg-red-700 transition-colors"
                           >
                             Reject
                           </button>

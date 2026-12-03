@@ -51,14 +51,14 @@ export const Services: React.FC = () => {
     {
       id: 'it-support',
       icon: Zap,
-      title: 'IT Support & Infrastructure',
-      description: 'Comprehensive IT solutions and cybersecurity services for your business.',
+      title: 'Business IT Support',
+      description: 'Day-to-day technology help for your business. Stigg Cyber serves clients across Canada with penetration testing and 24/7 monitoring, plus ISO 27001 and compliance. Monitoring storage can be in Canada, or in Europe, Ukraine, or another region, and pricing depends on that location.',
       features: [
-        'Network security assessment',
-        'Firewall configuration and management',
-        'Cybersecurity training',
+        'Help with computers, software, and user accounts',
+        'Network setup, maintenance, and troubleshooting',
         'Data backup and recovery',
-        'IT infrastructure consulting'
+        'On-site and remote support',
+        'A direct link to Stigg Cyber, which serves clients across Canada'
       ],
       image: getServiceImage('it-support')
     },
@@ -87,13 +87,13 @@ export const Services: React.FC = () => {
         canonicalUrl="/services"
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Our Security Services
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto">
               Comprehensive protection solutions tailored to your specific security needs.
             </p>
           </div>
@@ -101,7 +101,7 @@ export const Services: React.FC = () => {
       </section>
 
       {/* Services Grid */}
-      <section className="py-16">
+      <section className="section">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="space-y-16">
             {services.map((service, index) => (
@@ -131,7 +131,7 @@ export const Services: React.FC = () => {
                   <div className="flex flex-col sm:flex-row gap-4">
                     <Link
                       to={`/services/${service.id}`}
-                      className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center justify-center"
+                      className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors inline-flex items-center justify-center"
                     >
                       Learn More
                       <ArrowRight className="ml-2 h-5 w-5" />
@@ -142,15 +142,24 @@ export const Services: React.FC = () => {
                     >
                       Get Quote
                     </Link>
+                    {service.id === 'it-support' && (
+                      <a
+                        href="https://cyber.stigg.ca"
+                        className="border-2 border-stigg-red text-stigg-red px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red hover:text-white transition-colors inline-flex items-center justify-center"
+                      >
+                        Stigg Cyber
+                        <ArrowRight className="ml-2 h-5 w-5" />
+                      </a>
+                    )}
                   </div>
                 </div>
                 <div className={index % 2 === 1 ? 'lg:col-start-1' : ''}>
-                  <img
-                    src={getServiceImage(service.id)}
-                    alt={service.title}
-                    className="rounded-lg shadow-xl w-full h-80 object-cover object-center"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/10 to-transparent rounded-lg"></div>
+                  <div className="media-grade h-80">
+                    <img
+                      src={getServiceImage(service.id)}
+                      alt={service.title}
+                    />
+                  </div>
                 </div>
               </div>
             ))}
@@ -170,14 +179,14 @@ export const Services: React.FC = () => {
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <Link
               to="/quote"
-              className="bg-stigg-red text-white px-8 py-4 rounded-full text-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center justify-center"
+              className="btn text-lg"
             >
               Get Your Free Quote Today - Response Within 2 Hours
               <ArrowRight className="ml-2 h-5 w-5" />
             </Link>
             <Link
               to="/contact"
-              className="border-2 border-stigg-red text-stigg-red px-8 py-4 rounded-full text-lg font-semibold hover:bg-stigg-red hover:text-white transition-colors inline-flex items-center justify-center"
+              className="btn-secondary text-lg"
             >
               Contact Us
             </Link>

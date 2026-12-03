@@ -327,7 +327,7 @@ export const AdvancedAnalytics: React.FC = () => {
               </div>
               <div className="w-full bg-gray-200 rounded-full h-3">
                 <div
-                  className="bg-red-600 h-3 rounded-full"
+                  className="bg-stigg-red h-3 rounded-full"
                   style={{
                     width: `${(stats.engagementMetrics.lowEngagement / (stats.engagementMetrics.highEngagement + stats.engagementMetrics.mediumEngagement + stats.engagementMetrics.lowEngagement || 1)) * 100}%`,
                   }}
@@ -407,7 +407,7 @@ export const AdvancedAnalytics: React.FC = () => {
           {/* Exit Pages */}
           <div className="bg-white rounded-lg shadow p-6">
             <div className="flex items-center gap-2 mb-4">
-              <LogOut className="h-5 w-5 text-red-600" />
+              <LogOut className="h-5 w-5 text-stigg-red" />
               <h2 className="text-lg font-semibold text-gray-900">Exit Pages</h2>
             </div>
             <div className="space-y-3">
@@ -441,7 +441,7 @@ export const AdvancedAnalytics: React.FC = () => {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           <button
             onClick={() => setShowHeatmap(!showHeatmap)}
-            className="bg-gradient-to-r from-orange-500 to-red-600 text-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow"
+            className="bg-gradient-to-r from-orange-500 to-stigg-red text-white p-6 rounded-lg shadow-lg hover:shadow-xl transition-shadow"
           >
             <Flame className="h-8 w-8 mx-auto mb-3" />
             <h3 className="text-xl font-semibold">View Heatmap</h3>

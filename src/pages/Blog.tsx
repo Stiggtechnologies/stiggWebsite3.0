@@ -52,13 +52,13 @@ export const Blog: React.FC = () => {
         canonicalUrl="/blog"
       />
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-r from-stigg-dark to-stigg-red text-white py-20">
+      <section className="bg-stigg-navy text-white py-24 lg:py-32">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
             <h1 className="text-4xl md:text-5xl font-bold mb-6">
               Security Insights & Tips
             </h1>
-            <p className="text-xl md:text-2xl text-blue-100 max-w-3xl mx-auto">
+            <p className="text-xl md:text-2xl text-white/80 max-w-3xl mx-auto">
               Stay informed with the latest security trends, best practices, and expert advice.
             </p>
           </div>
@@ -100,7 +100,7 @@ export const Blog: React.FC = () => {
                   </div>
                   <Link
                     to={`/blog/${featuredPost.slug}`}
-                    className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center"
+                    className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors inline-flex items-center"
                   >
                     Read More
                     <ArrowRight className="ml-2 h-5 w-5" />
@@ -161,7 +161,7 @@ export const Blog: React.FC = () => {
                   </div>
                   <Link
                     to={`/blog/${post.slug}`}
-                    className="text-stigg-red hover:text-stigg-800 font-semibold inline-flex items-center"
+                    className="text-stigg-red hover:text-stigg-red-hover font-semibold inline-flex items-center"
                   >
                     Read More
                     <ArrowRight className="ml-1 h-4 w-4" />

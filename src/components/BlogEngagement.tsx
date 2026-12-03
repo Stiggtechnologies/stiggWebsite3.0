@@ -101,7 +101,7 @@ export const BlogEngagement: React.FC<BlogEngagementProps> = ({ post, onEngageme
         <button
           onClick={handleLike}
           className={`flex items-center justify-center w-10 h-10 rounded-full transition-colors ${
-            liked ? 'bg-red-100 text-red-600' : 'bg-gray-100 text-gray-600 hover:bg-red-50 hover:text-red-600'
+            liked ? 'bg-red-100 text-stigg-red' : 'bg-gray-100 text-gray-600 hover:bg-red-50 hover:text-stigg-red'
           }`}
           title="Like this article"
         >
@@ -112,7 +112,7 @@ export const BlogEngagement: React.FC<BlogEngagementProps> = ({ post, onEngageme
         <button
           onClick={handleBookmark}
           className={`flex items-center justify-center w-10 h-10 rounded-full transition-colors ${
-            bookmarked ? 'bg-blue-100 text-blue-600' : 'bg-gray-100 text-gray-600 hover:bg-blue-50 hover:text-blue-600'
+            bookmarked ? 'bg-stigg-bg-subtle text-stigg-navy' : 'bg-stigg-bg-subtle text-stigg-ink hover:text-stigg-red'
           }`}
           title="Bookmark this article"
         >
@@ -178,7 +178,7 @@ export const BlogEngagement: React.FC<BlogEngagementProps> = ({ post, onEngageme
           <button
             onClick={handleLike}
             className={`flex flex-col items-center space-y-1 ${
-              liked ? 'text-red-600' : 'text-gray-600'
+              liked ? 'text-stigg-red' : 'text-gray-600'
             }`}
           >
             <Heart className={`h-5 w-5 ${liked ? 'fill-current' : ''}`} />
@@ -188,7 +188,7 @@ export const BlogEngagement: React.FC<BlogEngagementProps> = ({ post, onEngageme
           <button
             onClick={handleBookmark}
             className={`flex flex-col items-center space-y-1 ${
-              bookmarked ? 'text-blue-600' : 'text-gray-600'
+              bookmarked ? 'text-stigg-navy' : 'text-stigg-ink'
             }`}
           >
             <Bookmark className={`h-5 w-5 ${bookmarked ? 'fill-current' : ''}`} />

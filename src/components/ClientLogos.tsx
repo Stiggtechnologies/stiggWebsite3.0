@@ -66,7 +66,7 @@ export const ClientLogos: React.FC = () => {
   ];
 
   return (
-    <section className="py-16 bg-gray-50">
+    <section className="section bg-stigg-bg-subtle">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">
@@ -87,11 +87,7 @@ export const ClientLogos: React.FC = () => {
                   className="max-h-12 max-w-full object-contain grayscale group-hover:grayscale-0 transition-all duration-300 hover:scale-105"
                 />
                 {/* Overlay with company name on hover */}
-                <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-85 transition-all duration-300 flex items-center justify-center">
-                  <span className="text-white text-xs font-semibold opacity-0 group-hover:opacity-100 transition-opacity duration-300 text-center px-2">
-                    {client.name}
-                  </span>
-                </div>
+                <span className="sr-only">{client.name}</span>
               </div>
             </div>
           ))}
@@ -103,19 +99,19 @@ export const ClientLogos: React.FC = () => {
             Serving 500+ clients across Alberta since 2014
           </p>
           <div className="flex flex-wrap justify-center items-center gap-8 text-sm text-gray-600">
-            <div className="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
+            <div className="flex items-center bg-white px-4 py-2 rounded-lg border border-black/10">
               <div className="w-3 h-3 bg-green-500 rounded-full mr-2"></div>
               <span className="font-medium">Licensed & Insured</span>
             </div>
-            <div className="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
-              <div className="w-3 h-3 bg-blue-500 rounded-full mr-2"></div>
+            <div className="flex items-center bg-white px-4 py-2 rounded-lg border border-black/10">
+              <div className="w-3 h-3 bg-stigg-navy rounded-lg mr-2"></div>
               <span className="font-medium">24/7 Service</span>
             </div>
-            <div className="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
+            <div className="flex items-center bg-white px-4 py-2 rounded-lg border border-black/10">
               <div className="w-3 h-3 bg-stigg-red rounded-full mr-2"></div>
               <span className="font-medium">Emergency Response</span>
             </div>
-            <div className="flex items-center bg-white px-4 py-2 rounded-full shadow-sm">
+            <div className="flex items-center bg-white px-4 py-2 rounded-lg border border-black/10">
               <div className="w-3 h-3 bg-purple-500 rounded-full mr-2"></div>
               <span className="font-medium">Alberta Wide Coverage</span>
             </div>

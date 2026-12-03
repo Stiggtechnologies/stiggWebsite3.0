@@ -52,7 +52,7 @@ export const ImageGallery: React.FC<ImageGalleryProps> = ({
               className="w-full h-40 object-cover object-center transition-transform group-hover:scale-105"
             />
             <div className="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-40 transition-all duration-300 flex items-center justify-center">
-              <span className="text-white opacity-0 group-hover:opacity-100 transition-opacity font-semibold">
+              <span className="text-white invisible group-hover:visible font-semibold">
                 View
               </span>
             </div>

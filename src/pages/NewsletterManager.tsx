@@ -217,7 +217,7 @@ export const NewsletterManager: React.FC = () => {
             </div>
             <button
               onClick={() => setShowCreateForm(true)}
-              className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors flex items-center"
+              className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors flex items-center"
             >
               <Plus className="h-5 w-5 mr-2" />
               New Campaign
@@ -345,7 +345,7 @@ export const NewsletterManager: React.FC = () => {
                 <div className="flex gap-4">
                   <button
                     type="submit"
-                    className="flex-1 bg-stigg-red text-white py-3 px-6 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors"
+                    className="flex-1 bg-stigg-red text-white py-3 px-6 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors"
                   >
                     Create Campaign
                   </button>
@@ -431,7 +431,7 @@ export const NewsletterManager: React.FC = () => {
                       {campaign.status !== 'sent' && (
                         <button
                           onClick={() => deleteCampaign(campaign.id)}
-                          className="bg-red-100 text-red-600 px-4 py-2 rounded-lg text-sm font-semibold hover:bg-red-200 transition-colors"
+                          className="bg-red-100 text-stigg-red px-4 py-2 rounded-lg text-sm font-semibold hover:bg-red-200 transition-colors"
                         >
                           <Trash2 className="h-4 w-4" />
                         </button>

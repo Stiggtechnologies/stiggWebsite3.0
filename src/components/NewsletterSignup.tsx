@@ -87,8 +87,8 @@ export const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
           Thank you for subscribing. Check your email for your free security assessment guide.
         </p>
         {leadScore > 50 && (
-          <div className="bg-blue-50 border border-blue-200 rounded-lg p-4 mt-4">
-            <p className="text-blue-800 text-sm">
+          <div className="bg-stigg-bg-subtle border border-black/10 rounded-lg p-4 mt-4">
+            <p className="text-stigg-navy text-sm">
               <strong>Priority Lead Detected:</strong> Our security consultant will contact you within 24 hours 
               to discuss your specific security needs.
             </p>
@@ -162,8 +162,8 @@ export const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
         </div>
 
         {leadScore > 0 && (
-          <div className={`${variant === 'inline' ? 'bg-blue-50 border border-blue-200' : 'bg-white bg-opacity-20 border border-white border-opacity-30'} rounded-lg p-3`}>
-            <p className={`${variant === 'inline' ? 'text-blue-800' : 'text-white'} text-sm`}>
+          <div className={`${variant === 'inline' ? 'bg-stigg-bg-subtle border border-black/10' : 'bg-white bg-opacity-20 border border-white border-opacity-30'} rounded-lg p-3`}>
+            <p className={`${variant === 'inline' ? 'text-stigg-navy' : 'text-white'} text-sm`}>
               <strong>AI Assessment:</strong> Based on your interests, you may benefit from a 
               {leadScore > 50 ? ' priority consultation' : ' security assessment'}.
             </p>
@@ -173,7 +173,7 @@ export const NewsletterSignup: React.FC<NewsletterSignupProps> = ({
         <button
           type="submit"
           disabled={isSubmitting || !email}
-          className={`w-full ${variant === 'inline' ? 'bg-stigg-red text-white hover:bg-stigg-red-dark' : 'bg-white text-gray-900 hover:bg-gray-100'} py-3 px-6 rounded-lg font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center shadow-sm`}
+          className={`w-full ${variant === 'inline' ? 'bg-stigg-red text-white hover:bg-stigg-red-hover' : 'bg-white text-gray-900 hover:bg-gray-100'} py-3 px-6 rounded-lg font-semibold transition-colors disabled:opacity-50 disabled:cursor-not-allowed flex items-center justify-center shadow-sm`}
         >
           {isSubmitting ? (
             <>

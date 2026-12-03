@@ -439,7 +439,7 @@ export const BlogEditor: React.FC = () => {
             <button
               type="submit"
               disabled={saving}
-              className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-800 transition-colors inline-flex items-center disabled:opacity-50"
+              className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors inline-flex items-center disabled:opacity-50"
             >
               <Save className="h-5 w-5 mr-2" />
               {saving ? 'Saving...' : 'Save Post'}

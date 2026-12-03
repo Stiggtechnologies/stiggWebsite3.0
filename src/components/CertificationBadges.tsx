@@ -7,30 +7,30 @@ export const CertificationBadges: React.FC = () => {
       icon: Shield,
       title: 'Alberta Licensed',
       description: 'Fully licensed security services provider',
-      color: 'bg-blue-100 text-blue-600'
+      color: 'bg-stigg-bg-subtle text-stigg-navy'
     },
     {
       icon: Award,
       title: 'Insured & Bonded',
       description: 'Comprehensive liability coverage',
-      color: 'bg-green-100 text-green-600'
+      color: 'bg-stigg-bg-subtle text-stigg-navy'
     },
     {
       icon: CheckCircle,
       title: 'BBB Accredited',
       description: 'Better Business Bureau member',
-      color: 'bg-purple-100 text-purple-600'
+      color: 'bg-stigg-bg-subtle text-stigg-navy'
     },
     {
       icon: Star,
-      title: 'ISO Certified',
-      description: 'Quality management standards',
-      color: 'bg-yellow-100 text-yellow-600'
+      title: 'Quality management standards',
+      description: 'Our ISO credential covers quality management. It is not an information-security certification.',
+      color: 'bg-stigg-bg-subtle text-stigg-red'
     }
   ];
 
   return (
-    <section className="py-16">
+    <section className="section">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">

@@ -152,7 +152,7 @@ export const AutomationSettings: React.FC = () => {
             </div>
             <button
               onClick={createNewRule}
-              className="bg-stigg-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors flex items-center"
+              className="bg-stigg-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors flex items-center"
             >
               <Plus className="h-4 w-4 mr-2" />
               Create Rule
@@ -169,7 +169,7 @@ export const AutomationSettings: React.FC = () => {
               <p className="text-gray-600 mb-6">Create your first automation rule to start intelligent lead management.</p>
               <button
                 onClick={createNewRule}
-                className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors"
+                className="bg-stigg-red text-white px-6 py-3 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors"
               >
                 Create Your First Rule
               </button>
@@ -211,7 +211,7 @@ export const AutomationSettings: React.FC = () => {
                       </button>
                       <button
                         onClick={() => deleteRule(rule.id)}
-                        className="text-red-600 hover:text-red-800 p-2"
+                        className="text-stigg-red hover:text-red-800 p-2"
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
@@ -305,7 +305,7 @@ export const AutomationSettings: React.FC = () => {
                   <label className="block text-sm font-medium text-gray-700">Conditions</label>
                   <button
                     onClick={addCondition}
-                    className="text-stigg-red hover:text-stigg-red-dark text-sm font-medium"
+                    className="text-stigg-red hover:text-stigg-red-hover text-sm font-medium"
                   >
                     + Add Condition
                   </button>
@@ -338,7 +338,7 @@ export const AutomationSettings: React.FC = () => {
                       />
                       <button
                         onClick={() => removeCondition(index)}
-                        className="text-red-600 hover:text-red-800 p-1"
+                        className="text-stigg-red hover:text-red-800 p-1"
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
@@ -353,7 +353,7 @@ export const AutomationSettings: React.FC = () => {
                   <label className="block text-sm font-medium text-gray-700">Actions</label>
                   <button
                     onClick={addAction}
-                    className="text-stigg-red hover:text-stigg-red-dark text-sm font-medium"
+                    className="text-stigg-red hover:text-stigg-red-hover text-sm font-medium"
                   >
                     + Add Action
                   </button>
@@ -379,7 +379,7 @@ export const AutomationSettings: React.FC = () => {
                       />
                       <button
                         onClick={() => removeAction(index)}
-                        className="text-red-600 hover:text-red-800 p-1"
+                        className="text-stigg-red hover:text-red-800 p-1"
                       >
                         <Trash2 className="h-4 w-4" />
                       </button>
@@ -401,7 +401,7 @@ export const AutomationSettings: React.FC = () => {
               </button>
               <button
                 onClick={saveRule}
-                className="bg-stigg-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-stigg-red-dark transition-colors flex items-center"
+                className="bg-stigg-red text-white px-4 py-2 rounded-lg font-semibold hover:bg-stigg-red-hover transition-colors flex items-center"
               >
                 <Save className="h-4 w-4 mr-2" />
                 Save Rule

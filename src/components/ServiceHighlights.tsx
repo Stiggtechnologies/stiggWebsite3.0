@@ -27,16 +27,16 @@ export const ServiceHighlights: React.FC = () => {
       stats: 'HD Monitoring Systems'
     },
     {
-      title: 'IT Security Solutions',
-      description: 'Comprehensive cybersecurity and network protection for your business.',
+      title: 'Business IT Support',
+      description: 'Day-to-day help with computers, networks, and backups for your business.',
       image: assets.services.itSupport.main,
       link: '/services/it-support',
-      stats: 'Expert IT Support'
+      stats: 'Day-to-day IT'
     }
   ];
 
   return (
-    <section className="py-16 bg-gray-50">
+    <section className="section bg-stigg-bg-subtle">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-12">
           <h2 className="text-3xl font-bold text-gray-900 mb-4">
@@ -56,7 +56,7 @@ export const ServiceHighlights: React.FC = () => {
                   alt={highlight.title}
                   className="w-full h-40 object-cover object-center"
                 />
-                <div className="absolute bottom-2 right-2 bg-stigg-red text-white px-3 py-1 rounded-full text-xs font-semibold shadow-lg">
+                <div className="absolute bottom-2 right-2 z-10 bg-stigg-red text-white px-3 py-1 rounded-lg text-xs font-medium">
                   {highlight.stats}
                 </div>
                 <div className="absolute inset-0 bg-gradient-to-t from-black/30 to-transparent"></div>
@@ -66,7 +66,7 @@ export const ServiceHighlights: React.FC = () => {
                 <p className="text-gray-600 text-sm mb-4">{highlight.description}</p>
                 <Link
                   to={highlight.link}
-                  className="text-stigg-red hover:text-stigg-800 font-semibold text-sm inline-flex items-center"
+                  className="text-stigg-red hover:text-stigg-red-hover font-semibold text-sm inline-flex items-center"
                 >
                   Learn More
                   <ArrowRight className="ml-1 h-3 w-3" />

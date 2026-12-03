@@ -3,27 +3,43 @@ export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['"IBM Plex Sans"', 'sans-serif'],
+        mono: ['"IBM Plex Mono"', 'ui-monospace', 'monospace'],
+      },
+      fontSize: {
+        xs: ['12px', { lineHeight: '16px' }],
+        sm: ['14px', { lineHeight: '20px' }],
+        base: ['16px', { lineHeight: '26px' }],
+        lg: ['18px', { lineHeight: '28px' }],
+        xl: ['24px', { lineHeight: '32px' }],
+        '2xl': ['32px', { lineHeight: '40px' }],
+        '3xl': ['48px', { lineHeight: '56px' }],
+        '4xl': ['56px', { lineHeight: '64px' }],
+        '5xl': ['56px', { lineHeight: '64px' }],
+        '6xl': ['56px', { lineHeight: '64px' }],
+      },
+      fontWeight: {
+        normal: '400',
+        medium: '500',
+        semibold: '600',
+        bold: '600',
+      },
+      borderRadius: {
+        md: '8px',
+        lg: '8px',
+        xl: '8px',
+        '2xl': '8px',
+        '3xl': '8px',
+      },
       colors: {
-        // Primary Stigg Brand Colors
-        'stigg': {
-          50: '#fef7f7',
-          100: '#fdeaea',
-          200: '#fbd5d5',
-          300: '#f7b3b3',
-          400: '#f18585',
-          500: '#e85a5a',
-          600: '#d63939',
-          700: '#b52d2d',
-          800: '#962929',
-          900: '#7d2727',
-          950: '#441111',
-        },
-        // Professional Color Palette
-        'stigg-red': '#8B1538',      // Primary brand red - WCAG AA compliant
-        'stigg-red-dark': '#6B1028', // Darker variant for better contrast
-        'stigg-red-light': '#A61E42', // Lighter variant for backgrounds
-        'stigg-dark': '#0f172a',     // Darker for better contrast
-        'stigg-dark-light': '#1e293b', // Lighter dark variant
+        'stigg-navy': 'var(--stigg-navy)',
+        'stigg-ink': 'var(--stigg-ink)',
+        'stigg-red': 'var(--stigg-red)',
+        'stigg-red-hover': 'var(--stigg-red-hover)',
+        'stigg-bg-subtle': 'var(--stigg-bg-subtle)',
+        'stigg-dark': 'var(--stigg-navy)',
+        'stigg-dark-light': '#1e293b',
         'stigg-gray': {
           50: '#f9fafb',
           100: '#f3f4f6',
@@ -36,32 +52,18 @@ export default {
           800: '#1f2937',
           900: '#111827',
         },
-        // High contrast text colors
-        'text-primary': '#0f172a',   // Dark blue-gray for primary text
-        'text-secondary': '#374151', // Medium gray for secondary text
-        'text-muted': '#6b7280',     // Light gray for muted text
-        'stigg-blue': {
-          50: '#eff6ff',
-          100: '#dbeafe',
-          200: '#bfdbfe',
-          300: '#93c5fd',
-          400: '#60a5fa',
-          500: '#3b82f6',
-          600: '#2563eb',
-          700: '#1d4ed8',
-          800: '#1e40af',
-          900: '#1e3a8a',
-        },
-        // Accent Colors
-        'stigg-accent': '#0f172a',   // Deep navy - high contrast
-        'stigg-success': '#047857',  // Darker green for better contrast
-        'stigg-success-light': '#d1fae5', // Light green background
-        'stigg-warning': '#b45309',  // Darker orange for better contrast
-        'stigg-warning-light': '#fef3c7', // Light orange background
-        'stigg-error': '#b91c1c',    // Darker red for better contrast
-        'stigg-error-light': '#fee2e2', // Light red background
-        'stigg-info': '#1e40af',     // Blue for info messages
-      }
+        'text-primary': 'var(--stigg-ink)',
+        'text-secondary': '#374151',
+        'text-muted': '#6b7280',
+        'stigg-accent': 'var(--stigg-navy)',
+        'stigg-success': '#047857',
+        'stigg-success-light': '#d1fae5',
+        'stigg-warning': '#b45309',
+        'stigg-warning-light': '#fef3c7',
+        'stigg-error': '#b91c1c',
+        'stigg-error-light': '#fee2e2',
+        'stigg-info': '#1e40af',
+      },
     },
   },
   plugins: [],
